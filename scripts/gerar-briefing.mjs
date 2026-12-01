@@ -181,15 +181,44 @@ RETORNE APENAS este JSON (sem markdown, sem texto extra):
 Retorne 4 itens de ALTA qualidade.`;
 
 // ─── Chamada à API ────────────────────────────────────────────────────
+//
+// A resposta pode ser interrompida de duas formas, e as duas devolviam um
+// JSON pela metade (que o parser recusava, sem dizer o motivo):
+//
+//   pause_turn  A API pausa turnos longos de busca web. Nao e erro: basta
+//               devolver a resposta parcial inalterada e pedir a continuacao.
+//   max_tokens  O orcamento de tokens acabou antes do fim do JSON. Aqui o
+//               motivo e informado a quem chamou, que repete com mais folga.
+//
 async function callClaude(userMsg, { maxTokens = 3000, maxSearches = 3 } = {}) {
-  const body = {
-    model: MODELO,
-    max_tokens: maxTokens,
-    system: SYS,
-    messages: [{ role: "user", content: userMsg }],
-    tools: [{ type: "web_search_20250305", name: "web_search", max_uses: maxSearches }],
-  };
+  const tools = [{ type: "web_search_20250305", name: "web_search", max_uses: maxSearches }];
+  const messages = [{ role: "user", content: userMsg }];
+  const pedacos = [];
+  let stopReason = null;
 
+  for (let volta = 1; volta <= 4; volta++) {
+    const data = await pedirMensagem({ model: MODELO, max_tokens: maxTokens,
+                                       system: SYS, messages, tools });
+    stopReason = data.stop_reason || null;
+
+    const blocos = Array.isArray(data.content) ? data.content : [];
+    const texto = blocos.filter((b) => b.type === "text").map((b) => b.text).join("");
+    if (texto) pedacos.push(texto);
+
+    if (stopReason === "pause_turn" && blocos.length) {
+      // Devolve a mensagem do assistente exatamente como veio e continua o turno.
+      messages.push({ role: "assistant", content: blocos });
+      console.log(`    (busca longa — continuando, volta ${volta + 1})`);
+      continue;
+    }
+    break;
+  }
+
+  return { texto: pedacos.join("").trim(), stopReason };
+}
+
+// Faz uma requisicao ao endpoint de mensagens e traduz os erros de HTTP.
+async function pedirMensagem(body) {
   const res = await fetch("https://api.anthropic.com/v1/messages", {
     method: "POST",
     headers: {
@@ -225,12 +254,7 @@ async function callClaude(userMsg, { maxTokens = 3000, maxSearches = 3 } = {}) {
     throw new Error(`HTTP ${res.status} — ${msg.slice(0, 500)}`);
   }
 
-  const data = await res.json();
-  return (data.content || [])
-    .filter((b) => b.type === "text")
-    .map((b) => b.text)
-    .join("")
-    .trim();
+  return res.json();
 }
 
 // ─── Parsing tolerante ────────────────────────────────────────────────
@@ -388,16 +412,33 @@ async function main() {
         excl +
         `\n\nUse no máximo ${nBuscas} buscas focadas e retorne ${nItens} itens. Body de 3 frases diretas.`;
 
-      const raw = await callClaude(msg, {
-        maxTokens: sozinho ? 4200 : 3000,
+      const orcamento = sozinho ? 6000 : 4500;
+
+      let { texto: raw, stopReason } = await callClaude(msg, {
+        maxTokens: orcamento,
         maxSearches: nBuscas,
       });
-      const parsed = parseJSON(raw);
+      let parsed = parseJSON(raw);
+
+      // JSON cortado por falta de tokens: repete uma vez com o dobro do
+      // orcamento antes de desistir do tema.
+      if (!parsed?.items?.length && stopReason === "max_tokens") {
+        console.warn(`  ⚠ ${tema.label}: resposta cortada no limite de tokens. Repetindo com o dobro.`);
+        ({ texto: raw, stopReason } = await callClaude(msg, {
+          maxTokens: orcamento * 2,
+          maxSearches: nBuscas,
+        }));
+        parsed = parseJSON(raw);
+      }
 
       if (!parsed?.items?.length) {
         console.warn(`  ⚠ ${tema.label}: a resposta nao veio no formato JSON esperado.`);
+        console.warn(`    Motivo da parada: ${stopReason || "nao informado"}`);
+        console.warn(`    Tamanho recebido: ${String(raw).length} caracteres.`);
         console.warn(`    Primeiros 400 caracteres recebidos:`);
         console.warn(`    ${String(raw).slice(0, 400).replace(/\n/g, "\n    ")}`);
+        console.warn(`    Ultimos 200 caracteres recebidos:`);
+        console.warn(`    ${String(raw).slice(-200).replace(/\n/g, "\n    ")}`);
         continue;
       }
 
