@@ -19,6 +19,12 @@ import { writeFileSync, readFileSync, existsSync, mkdirSync, readdirSync } from 
 const API_KEY_BRUTA = process.env.ANTHROPIC_API_KEY || "";
 const API_KEY = API_KEY_BRUTA.replace(/\s+/g, "");
 
+// Modelo usado em todas as chamadas. A Anthropic aposenta modelos antigos de
+// tempos em tempos (o claude-sonnet-4-5 saiu do ar em 30/11/2026) e a chamada
+// passa a devolver HTTP 404. Quando isso acontecer, troque APENAS esta linha
+// pelo modelo indicado em platform.claude.com > Model deprecations.
+const MODELO = "claude-sonnet-5-5";
+
 function fatal(titulo, detalhe, comoResolver) {
   console.error("\n" + "=".repeat(68));
   console.error("ERRO: " + titulo);
@@ -177,7 +183,7 @@ Retorne 4 itens de ALTA qualidade.`;
 // ─── Chamada à API ────────────────────────────────────────────────────
 async function callClaude(userMsg, { maxTokens = 3000, maxSearches = 3 } = {}) {
   const body = {
-    model: "claude-sonnet-4-5",
+    model: MODELO,
     max_tokens: maxTokens,
     system: SYS,
     messages: [{ role: "user", content: userMsg }],
@@ -306,7 +312,7 @@ async function preflight() {
       "anthropic-version": "2023-06-01",
     },
     body: JSON.stringify({
-      model: "claude-sonnet-4-5",
+      model: MODELO,
       max_tokens: 8,
       messages: [{ role: "user", content: "ok" }],
     }),
@@ -327,8 +333,12 @@ async function preflight() {
         "Adicione creditos em console.anthropic.com > Billing > Add Credits (minimo US$ 5).");
     }
     if (res.status === 404 && /model/i.test(msg)) {
-      fatal("O modelo nao esta disponivel para esta chave.", msg,
-        "Verifique em console.anthropic.com se a conta tem acesso ao claude-sonnet-4-5.");
+      fatal("O modelo '" + MODELO + "' nao existe mais ou nao esta disponivel.", msg,
+        "A Anthropic aposenta modelos antigos periodicamente.\n" +
+        "Abra platform.claude.com/docs/en/about-claude/model-deprecations,\n" +
+        "veja qual modelo substitui o atual e troque a linha\n" +
+        '  const MODELO = "' + MODELO + '";\n' +
+        "no topo do arquivo scripts/gerar-briefing.mjs. E a unica linha a mudar.");
     }
     fatal("A API respondeu HTTP " + res.status + " na verificacao inicial.", msg,
       "Confira a chave e os creditos em console.anthropic.com.");
