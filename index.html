@@ -3212,10 +3212,18 @@ function parseJSON(text) {
   return null;
 }
 
+// ── Modelos usados pelo app ──────────────────────────────────────
+// A Anthropic aposenta modelos antigos de tempos em tempos e a chamada passa
+// a devolver HTTP 404 ("model not found"). O claude-sonnet-4-5 saiu do ar em
+// 30/11/2026. Quando isso se repetir, troque APENAS estas duas linhas pelos
+// modelos indicados em platform.claude.com > Model deprecations.
+const MODELO_PRINCIPAL = "claude-sonnet-5-5";   // pesquisa e análise
+const MODELO_RAPIDO    = "claude-haiku-5-5";    // tarefas curtas e baratas
+
 // ── API call with optional web_search tool ───────────────────────
 async function callClaude(systemPrompt, userContent, opts = {}) {
   const {
-    model    = "claude-sonnet-4-5",
+    model    = MODELO_PRINCIPAL,
     maxTokens = 5000,
     useSearch = false,
     maxSearches = 3,
@@ -3300,7 +3308,7 @@ async function doSearch(q) {
 
     // Single call: research + self-review fused (was 2 sequential calls)
     const raw = await callClaude(SYS_RESEARCH, userMsg, {
-      model: "claude-sonnet-4-5",
+      model: MODELO_PRINCIPAL,
       maxTokens: deep ? 3800 : 2800,
       useSearch: true,
       maxSearches: deep ? 3 : 2
@@ -3584,7 +3592,7 @@ async function gerarEdicaoAgora() {
         + "\nConsulta: panorama das novidades mais relevantes dos últimos 30 dias"
         + (topicos ? ", cobrindo: " + topicos : "")
         + "\n\nModo rápido: no máximo 2 buscas focadas e 4 itens. Body de 3 frases diretas.",
-        { model: "claude-sonnet-4-5", maxTokens: 2800, useSearch: true, maxSearches: 2 });
+        { model: MODELO_PRINCIPAL, maxTokens: 2800, useSearch: true, maxSearches: 2 });
       const parsed = parseJSON(raw);
       if (parsed && parsed.items && parsed.items.length) {
         editorias.push({
@@ -4370,7 +4378,7 @@ async function generatePodcast() {
       method: "POST",
       headers: { "Content-Type": "application/json", "x-api-key": apiKey, "anthropic-version": "2023-06-01", "anthropic-dangerous-direct-browser-access": "true" },
       body: JSON.stringify({
-        model: "claude-haiku-4-5-20251001",
+        model: MODELO_RAPIDO,
         max_tokens: 2000,
         system: PODCAST_SYS,
         messages: [{ role: "user", content: `Data: ${today}
@@ -5188,7 +5196,7 @@ async function runComparison() {
     const raw = await callClaude(compSys,
       `Compare estas normas sobre ${T.label}:
 ${normList}`,
-      { model: "claude-haiku-4-5-20251001", maxTokens: 2000, useSearch: false }
+      { model: MODELO_RAPIDO, maxTokens: 2000, useSearch: false }
     );
     let parsed = null;
     try { parsed = JSON.parse(raw.trim()); } catch(_) {
@@ -5686,7 +5694,7 @@ async function sendAgentMsg() {
 
   try {
     const raw = await callClaude(AGENT_SYS, agentHistory.slice(-8), {
-      model: "claude-sonnet-4-5",
+      model: MODELO_PRINCIPAL,
       maxTokens: 4000,
       useSearch: false,
       isConversation: true
