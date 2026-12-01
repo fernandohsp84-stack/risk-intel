@@ -1,0 +1,99 @@
+{
+  "data": "2026-12-01",
+  "edicao": "Risco de Modelo",
+  "foco": "Risco de Modelo",
+  "gerado": "01/12, 09:20",
+  "manchete": "Nos últimos 30 dias, o destaque foi o pacote CMN/BCB de 25/11/2026 sobre risco de endividamento e a consulta do BCBS de 9/11/2026 sobre IRRBB, que inclui expectativas de gestão e validação de modelos. Para IFRS 9, Backtesting e Stress Test, as fontes mais fortes ficam um pouco antes da janela de 30 dias (PRA em 30/09 e REF do BCB em 27/10) ou têm conteúdo apenas parcialmente confirmado.",
+  "editorias": [
+    {
+      "themeId": "modelo",
+      "titulo": "Risco de Modelo",
+      "itens": [
+        {
+          "title": "BCBS consulta guidance adicional de Pilar 2 sobre IRRBB com foco em governança e validação de modelos",
+          "body": "Em 9/11/2026 o Comitê de Basileia abriu consulta sobre guidance adicional de Pilar 2 para IRRBB. O texto propõe orientação sobre gestão e validação de modelos, stress testing, controles de IRRBB, ganhos e perdas embutidos e indicadores de resultado. Os comentários vão até 9/02/2027, e bancos brasileiros devem usar esse prazo para comparar seus modelos de comportamento de depósitos e de prepagamento com o inventário, a governança e a validação independente que o BCBS passa a esperar.",
+          "source": "BCBS / Global Regulation Tomorrow (Norton Rose Fulbright)",
+          "sourceCode": "BIS",
+          "tag": "Governança de Modelos",
+          "themeId": "modelo",
+          "date": "09/11/2026",
+          "relevance": "alto",
+          "confidence": "alto",
+          "normRef": "Basel Framework SRP31 e SRP98 (consulta de 09/11/2026)",
+          "metric": "Prazo de comentários: 09/02/2027",
+          "url": "https://www.regulationtomorrow.com/2026/11/basel-committee-consults-on-additional-pillar-2-guidance-on-irrbb/"
+        },
+        {
+          "title": "Resoluções CMN 5.349 e BCB 608 incorporam risco de endividamento (ETI/CFI) ao gerenciamento de risco de crédito",
+          "body": "As Resoluções CMN nº 5.349/2026 e BCB nº 608/2026 exigem políticas de gerenciamento do risco de crédito baseadas nos indicadores ETI (Endividamento Total Individual) e CFI (Comprometimento Financeiro Individual). Cada instituição deve definir faixas de CFI de risco elevado e excessivo, fixar um limite máximo em relação ao patrimônio de referência e restringir novas dívidas para clientes na faixa excessiva. Na prática, scorecards, políticas de concessão e modelos de limite passam a depender dos indicadores ETI e CFI, o que exige validação independente, documentação das faixas e monitoramento de desempenho antes de 2027, quando as regras entram em vigor.",
+          "source": "CMN / BCB (via MPPR – CAOP Consumidor)",
+          "sourceCode": "CMN",
+          "tag": "Validação de Modelos",
+          "themeId": "modelo",
+          "date": "25/11/2026",
+          "relevance": "alto",
+          "confidence": "alto",
+          "normRef": "Resolução CMN nº 5.349/2026; Resolução BCB nº 608/2026 (altera Res. CMN 4.557/2017 e 4.606/2017)",
+          "metric": "Vigência entre jan e nov/2027, em sua maioria em 1º/07/2027",
+          "url": "https://site.mppr.mp.br/consumidor/Noticia/CMN-e-Banco-Central-editam-pacote-de-normas-para-prevenir-o-superendividamento"
+        },
+        {
+          "title": "PRA publica feedback temático sobre ECL IFRS 9: validação, tiering de modelos e monitoramento de modelos com poucos dados (fora da janela de 30 dias)",
+          "body": "A carta Dear CFO do PRA traz feedback temático da revisão dos relatórios de auditores de 2026 sobre ECL pelo IFRS 9 e risco climático. Como boas práticas, cita limites de modelo documentados, análise de sensibilidade para calibrá-los e revisão independente por validação de modelos. A carta é de 30/09/2026 e fica fora dos 30 dias, mas serve de referência para bancos brasileiros sob a Res. CMN 4.966 revisarem a tiering de modelos de ECL, o escalonamento dos achados de validação e os ajustes pós-modelo (PMAs).",
+          "source": "Bank of England / PRA",
+          "sourceCode": "BIS",
+          "tag": "IFRS 9 & ECL",
+          "themeId": "modelo",
+          "date": "30/09/2026",
+          "relevance": "médio",
+          "confidence": "alto",
+          "normRef": "PRA Dear CFO letter de 30/09/2026 (IFRS 9 ECL)",
+          "metric": "",
+          "url": "https://www.bankofengland.co.uk/prudential-regulation/letter/2026/thematic-feedback-on-accounting-for-ifrs-9-ecl"
+        },
+        {
+          "title": "Fed Stress Testing Research Conference traz evidência de instabilidade paramétrica macro em modelos de perda de auto loans",
+          "body": "A conferência de pesquisa sobre stress testing do Federal Reserve ocorreu no Fed de Boston em 5 e 6/11/2026. A programação inclui o paper \"Macroeconomic Parameter Instability in Auto Loan Loss Models\", do Fed de Cleveland. Só o título e a programação foram confirmados, não o conteúdo do paper, mas o tema indica que backtests de modelos de perda condicionados à macroeconomia devem testar a estabilidade dos coeficientes em subperíodos, o que vale para carteiras de veículos e crédito pessoal de bancos brasileiros.",
+          "source": "Federal Reserve Bank of Boston",
+          "sourceCode": "BIS",
+          "tag": "Backtesting",
+          "themeId": "modelo",
+          "date": "05–06/11/2026",
+          "relevance": "médio",
+          "confidence": "médio",
+          "normRef": "",
+          "metric": "",
+          "url": "https://www.bostonfed.org/news-and-events/events/federal-reserve-stress-testing-research-conference/2026.aspx"
+        },
+        {
+          "title": "REF 1S/2026 do BCB: testes de estresse de capital e liquidez indicam resiliência, com ativos problemáticos no maior nível desde 2012",
+          "body": "O Relatório de Estabilidade Financeira referente ao primeiro semestre de 2026 foi divulgado em 27/10. Os testes de estresse de capital e de liquidez indicam robustez do sistema bancário. Os ativos problemáticos atingiram o maior nível desde 2012, com probabilidades de default elevadas persistindo no segundo semestre de 2026, o que pressiona os bancos a recalibrar PDs e cenários dos testes internos, já que o REF foi publicado pouco antes da janela de 30 dias.",
+          "source": "Banco Central do Brasil – REF v.25 (via Correio Braziliense e Safra)",
+          "sourceCode": "BCB",
+          "tag": "Stress Test",
+          "themeId": "modelo",
+          "date": "27/10/2026",
+          "relevance": "alto",
+          "confidence": "alto",
+          "normRef": "Relatório de Estabilidade Financeira v.25 (out/2026)",
+          "metric": "Ativos problemáticos no maior nível desde 2012",
+          "url": "https://www.bcb.gov.br/content/publicacoes/ref/202610/RELESTAB202610-refPub.pdf"
+        },
+        {
+          "title": "BCBS abre consulta sobre emendas técnicas ao método de modelos internos de risco de contraparte (IMM) e ao LCR",
+          "body": "A consulta \"Various technical amendments\" do BCBS foi publicada em 30/11/2026 e está com status aberto. As questões interpretativas tratam do método de modelos internos para risco de crédito de contraparte e do índice de cobertura de liquidez. O conteúdo detalhado das emendas não foi confirmado, mas bancos com modelos internos de CCR ou de derivativos devem acompanhar a consulta para reavaliar premissas de validação e documentação.",
+          "source": "BIS / BCBS",
+          "sourceCode": "BIS",
+          "tag": "Validação de Modelos",
+          "themeId": "modelo",
+          "date": "30/11/2026",
+          "relevance": "médio",
+          "confidence": "médio",
+          "normRef": "BCBS – Various technical amendments (consultivo, 30/11/2026)",
+          "metric": "",
+          "url": "https://www.bis.org/publications/various-technical-amendments"
+        }
+      ]
+    }
+  ]
+}

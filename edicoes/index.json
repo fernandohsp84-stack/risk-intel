@@ -1,6 +1,16 @@
 {
-  "atualizado": "27/11, 16:23",
+  "atualizado": "01/12, 09:20",
   "edicoes": [
+    {
+      "data": "2026-12-01",
+      "foco": "Risco de Modelo",
+      "manchete": "Nos últimos 30 dias, o destaque foi o pacote CMN/BCB de 25/11/2026 sobre risco de endividamento e a consulta do BCBS de 9/11/2026 sobre IRRBB, que inclui expectativas de gestão e validação de modelos. Para IFRS 9, Backte",
+      "editorias": 1,
+      "itens": 6,
+      "temas": [
+        "Risco de Modelo"
+      ]
+    },
     {
       "data": "2026-11-27",
       "foco": "Risco Climático",
