@@ -1,6 +1,17 @@
 {
-  "atualizado": "02/12, 04:39",
+  "atualizado": "03/12, 09:22",
   "edicoes": [
+    {
+      "data": "2026-12-03",
+      "foco": "Risco de Mercado e Liquidez",
+      "manchete": "Nos últimos 30 dias, o foco foi a transição para o FRTB no Brasil (bloco da Res. BCB 470 que vale a partir de 1/1/2027) e a agenda do Comitê de Basileia, com uma consulta sobre o método de modelos internos (IMM) para ris",
+      "editorias": 2,
+      "itens": 8,
+      "temas": [
+        "Risco de Mercado",
+        "Risco de Liquidez"
+      ]
+    },
     {
       "data": "2026-12-02",
       "foco": "Risco de Crédito",

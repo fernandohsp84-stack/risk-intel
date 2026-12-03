@@ -1,0 +1,133 @@
+{
+  "data": "2026-12-03",
+  "edicao": "Risco de Mercado e Liquidez",
+  "foco": "Risco de Mercado e Liquidez",
+  "gerado": "03/12, 09:22",
+  "manchete": "Nos últimos 30 dias, o foco foi a transição para o FRTB no Brasil (bloco da Res. BCB 470 que vale a partir de 1/1/2027) e a agenda do Comitê de Basileia, com uma consulta sobre o método de modelos internos (IMM) para risco de crédito de contraparte em derivativos. A busca não trouxe fonte primária nova sobre IRRBB nem sobre VaR & Backtesting além da Res. BCB 592/2026, que já foi publicada, então esses temas ficam sem item novo. Em 18/11/2026 o Comitê de Basileia decidiu consultar sobre emendas técnicas ao LCR e sobre revisões dos Princípios de Liquidez de 2008. No Brasil, o REF de outubro/2026 confirma que o LCR passa a valer para o S2 e o LCRS para S3 e S4 a partir de 2027, e o reporte LCR para S1 a S4 está em homologação até 31/12/2026. Não encontrei norma nova dos últimos 30 dias sobre funding e captação, então não incluí item com essa tag.",
+  "editorias": [
+    {
+      "themeId": "mercado",
+      "titulo": "Risco de Mercado",
+      "itens": [
+        {
+          "title": "Res. BCB 470/2025: contagem regressiva para 1/1/2027 e ajustes nos CADOCs prudenciais",
+          "body": "Em 17/11/2026, o FEBRABAN Tech/GRisc teve um painel do BCB e da MAPS sobre a Res. BCB 470 e as mudanças nos CADOCs prudenciais ligadas ao FRTB. A programação inclui os ajustes recentes na Resolução BCB 470, entre eles a Resolução BCB 592, e as alterações nos CADOCs prudenciais. Os dispositivos da Res. 470 alterados pela 592, incluindo o Anexo II-A, pertencem ao bloco que só começa a valer em 1º de janeiro de 2027. Para o banco, isso exige validar o cálculo de RWASENS e a geração dos novos CADOCs em ambiente paralelo antes da vigência. A fonte é um evento de mercado, e o conteúdo das alterações nos CADOCs não foi confirmado em norma do BCB.",
+          "source": "MAPS / FEBRABAN GRisc 2026",
+          "sourceCode": "FEBRABAN",
+          "tag": "FRTB",
+          "themeId": "mercado",
+          "date": "13/11/2026 (painel em 17/11/2026)",
+          "relevance": "alto",
+          "confidence": "médio",
+          "normRef": "Res. BCB 470/2025",
+          "metric": "Vigência do bloco RWASENS/Anexo II-A da Res. BCB 470: 1/1/2027",
+          "url": "https://www.maps.com.br/frtb-resolucao-bcb-470-impactos-capital-grisc-2026/"
+        },
+        {
+          "title": "BCBS inicia avaliações de jurisdição (RCAP) dos padrões Basileia III pendentes",
+          "body": "O comunicado do BIS de 18/11/2026 informa o fim da reunião do Comitê de Basileia. O Comitê começou as avaliações jurisdicionais dos padrões de Basileia III ainda pendentes, e a primeira cobrirá risco de crédito e risco operacional em Hong Kong. A primeira avaliação não trata de risco de mercado, mas confirma que a verificação de consistência dos demais padrões, FRTB incluído, está avançando. Para o banco brasileiro, o desenho da Res. 470 tende a ser comparado com o padrão BCBS, então desvios de calibragem precisam estar documentados e justificados.",
+          "source": "BIS – Basel Committee press release",
+          "sourceCode": "BIS",
+          "tag": "FRTB",
+          "themeId": "mercado",
+          "date": "18/11/2026",
+          "relevance": "médio",
+          "confidence": "alto",
+          "normRef": "",
+          "metric": "Primeira avaliação RCAP da nova rodada: Hong Kong SAR (crédito e risco operacional)",
+          "url": "https://www.bis.org/media-releases/20261118-basel-committee-discusses-risks-and-vulnerabilities-faced-global-banking-system"
+        },
+        {
+          "title": "BCBS: consulta sobre emendas técnicas ao IMM de risco de crédito de contraparte (derivativos)",
+          "body": "O BIS publicou em 30/11/2026 a consulta \"Various technical amendments\", com status aberto. Ela trata de questões interpretativas sobre o método de modelos internos para risco de crédito de contraparte e sobre o índice de cobertura de liquidez (LCR). O número BCBS dXXX não constava nos resultados e por isso não é citado. O IMM de CCR afeta o EAD de derivativos OTC, e o Brasil é um dos mercados com mais derivativos de balcão registrados. Vale acompanhar o prazo da consulta e avaliar eventuais reflexos nas regras de CCR do BCB.",
+          "source": "BIS – Basel Committee on Banking Supervision",
+          "sourceCode": "BIS",
+          "tag": "Derivativos",
+          "themeId": "mercado",
+          "date": "30/11/2026",
+          "relevance": "médio",
+          "confidence": "alto",
+          "normRef": "",
+          "metric": "Consulta aberta; escopo: IMM para CCR e LCR",
+          "url": "https://www.bis.org/publications/various-technical-amendments"
+        },
+        {
+          "title": "Minuta BCB (CP 126/2025): ativos virtuais e tokens na carteira de negociação",
+          "body": "O Edital de Consulta Pública BCB nº 126/2025, de 29/10/2025, traz minuta de resolução com seção sobre a classificação de ativos virtuais e tokens na carteira de negociação ou na carteira bancária. A minuta prevê que, quando classificados na carteira de negociação, ativos virtuais e tokens ficam sujeitos ao tratamento específico da resolução, conforme os fatores de risco a que estejam expostos. Esse é um documento de consulta de 2025, fora da janela de 30 dias, e a versão final não foi confirmada nesta busca. Mesmo assim, bancos com mesas de cripto ou tokenização devem definir desde já a política de classificação e o mapeamento de fatores de risco para o FRTB.",
+          "source": "BCB – Edital de Consulta Pública 126/2025 (cópia hospedada pela ABCripto)",
+          "sourceCode": "BCB",
+          "tag": "Carteira de Negociação",
+          "themeId": "mercado",
+          "date": "Edital de 29/10/2025; cópia publicada em 2026",
+          "relevance": "médio",
+          "confidence": "médio",
+          "normRef": "Edital de Consulta Pública BCB nº 126/2025",
+          "metric": "",
+          "url": "https://abcripto.com.br/wp-content/uploads/2026/08/edital__banco-central-do-brasil__consulta-publica-126-2025.pdf"
+        }
+      ]
+    },
+    {
+      "themeId": "liquidez",
+      "titulo": "Risco de Liquidez",
+      "itens": [
+        {
+          "title": "BCBS abre consulta de emendas técnicas ao LCR e reorganiza capítulos LCR/NSFR no Basel Framework",
+          "body": "O site do BCBS lista consulta aberta de 30/11/2026 chamada \"Various technical amendments\", na área de risco de liquidez. O documento de diretrizes consolidadas propõe mover o conteúdo do LCR99 para um novo capítulo LQY30 e o do NSF99 para o LQY40. Para bancos brasileiros S1 e S2, isso pede mapear as referências de CRE/LCR/NSF da Circular 3.749 e das normas do LCR e comentar a consulta via Febraban/BCB.",
+          "source": "BIS/BCBS – Basel Framework e Consolidated guidelines",
+          "sourceCode": "BIS",
+          "tag": "NSFR",
+          "themeId": "liquidez",
+          "date": "30/11/2026",
+          "relevance": "alto",
+          "confidence": "alto",
+          "normRef": "Consulta BCBS – Various technical amendments (LQY30/LQY40)",
+          "metric": "Capítulos LCR99→LQY30 e NSF99→LQY40",
+          "url": "https://www.bis.org/committees/bcbs/overview"
+        },
+        {
+          "title": "BCBS fecha avaliação e consultará revisão dos Princípios de Gestão e Supervisão do Risco de Liquidez (2008)",
+          "body": "O Comitê concluiu a avaliação de atualizações pontuais dos Princípios de 2008 e decidiu abrir consulta pública sobre as revisões. A consulta está prevista para dezembro de 2026. Para bancos brasileiros, a revisão deve alterar as expectativas sobre testes de estresse, planos de contingência e gestão de liquidez intradiária, o que afeta a Res. CMN 4.557/2017, e vale antecipar uma análise de gaps.",
+          "source": "BIS – Basel Committee press release 18/11/2026",
+          "sourceCode": "BIS",
+          "tag": "Stress de Liquidez",
+          "themeId": "liquidez",
+          "date": "18/11/2026",
+          "relevance": "alto",
+          "confidence": "alto",
+          "normRef": "Principles for Sound Liquidity Risk Management and Supervision (2008) – consulta",
+          "metric": "Consulta prevista para dezembro/2026",
+          "url": "https://www.bis.org/media-releases/20261118-basel-committee-discusses-risks-and-vulnerabilities-faced-global-banking-system"
+        },
+        {
+          "title": "REF Out/2026: NSFR do S1 sob a Res. CMN 4.616 e transição para LCR (S2) e LCRS (S3/S4) em 2027",
+          "body": "O REF de outubro/2026 recorda que o NSFR foi criado pela Resolução CMN 4.616/2017, com metodologia da Circular 3.869/2017, e acompanha o NSFR agregado das IFs do S1 (atualmente 6 IFs). A partir de 2027 o S2 passa a cumprir o LCR e o LCRS entra em vigor para S3 e S4. Estudos de impacto do BC indicam que, em geral, essas instituições têm liquidez compatível com os novos requisitos. Para o S1, o NSFR segue sendo o parâmetro de liquidez estrutural a monitorar contra o limite regulamentar. Para as demais instituições, o relatório indica que a adaptação ao LCR/LCRS tende a ser de baixo impacto.",
+          "source": "BCB – Relatório de Estabilidade Financeira (Out/2026)",
+          "sourceCode": "BCB",
+          "tag": "Res. CMN 4.616",
+          "themeId": "liquidez",
+          "date": "Outubro/2026",
+          "relevance": "alto",
+          "confidence": "alto",
+          "normRef": "Res. CMN 4.616/2017; Circular 3.869/2017; Res. CMN 5.296/2026",
+          "metric": "NSFR agregado do S1 (6 IFs) vs. limite regulamentar; LCR no S2 e LCRS em S3/S4 a partir de 2027",
+          "url": "https://www.bcb.gov.br/content/publicacoes/ref/202610/RELESTAB202610-refPub.pdf"
+        },
+        {
+          "title": "Res. BCB 577/2026: reporte obrigatório de risco de liquidez e LCR para S1–S4, com homologação até 31/12/2026",
+          "body": "A Resolução BCB 577, de 23/06/2026, altera a Res. 207/2022 e torna obrigatório o reporte de informações de risco de liquidez e do LCR para todos os conglomerados prudenciais S1 a S4. A norma vigora desde 01/07/2026 e o envio pode ser feito em homologação, sem penalidade, até 31/12/2026. A janela de homologação encerra em cerca de quatro semanas, então os bancos devem validar agora as bases consolidadas e subconsolidadas e os controles de dados antes do reporte oficial. Fonte secundária (Atlas Público): vale conferir o texto no site do BCB.",
+          "source": "Atlas Público (sobre Res. BCB 577/2026)",
+          "sourceCode": "BCB",
+          "tag": "LCR",
+          "themeId": "liquidez",
+          "date": "23/06/2026 (prazo de homologação: 31/12/2026)",
+          "relevance": "médio",
+          "confidence": "médio",
+          "normRef": "Res. BCB 577/2026; Res. BCB 207/2022",
+          "metric": "Homologação até 31/12/2026; vigência 01/07/2026",
+          "url": "https://atlaspublico.com.br/noticias/banco-central-torna-obrigatorio-reporte-de-risco-de-566512"
+        }
+      ]
+    }
+  ]
+}
