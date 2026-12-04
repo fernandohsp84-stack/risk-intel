@@ -1,6 +1,16 @@
 {
-  "atualizado": "03/12, 09:22",
+  "atualizado": "04/12, 15:50",
   "edicoes": [
+    {
+      "data": "2026-12-04",
+      "foco": "Risco Climático",
+      "manchete": "Só o item do BCE (26/nov/2026) cai estritamente nos últimos 30 dias. Os demais são marcos recentes ainda em implementação: Res. BCB 586/2026 (GRSAC), Res. CVM 244/2026 (IFRS S2) e as diretrizes do BCBS. Não encontrei pub",
+      "editorias": 1,
+      "itens": 6,
+      "temas": [
+        "Risco Climático"
+      ]
+    },
     {
       "data": "2026-12-03",
       "foco": "Risco de Mercado e Liquidez",
