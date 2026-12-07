@@ -1,0 +1,99 @@
+{
+  "data": "2026-12-07",
+  "edicao": "Risco de IA",
+  "foco": "Risco de IA",
+  "gerado": "07/12, 20:40",
+  "manchete": "Nos últimos 30 dias, o destaque foi o OCC (EUA) criar um framework de supervisão para IA generativa e agêntica, enquanto o BIS passou a tratar a IA como risco de mercado e de financiamento. No Brasil, o BC ainda não tem norma específica de IA e trata o tema por regras existentes (CMN 4.893, transparência de crédito), com atenção especial à concentração em fornecedores.",
+  "editorias": [
+    {
+      "themeId": "ia",
+      "titulo": "Risco de IA",
+      "itens": [
+        {
+          "title": "OCC Bulletin 2026-54: framework de exame para IA generativa e agêntica em bancos",
+          "body": "Em 4/11/2026 o OCC emitiu o Bulletin 2026-54, 'Super Intelligence: Supervisory Framework', um framework de exame para o uso de IA generativa e agêntica pelos bancos. O documento tem 16 componentes, 6 pilares e classificação de consequência em 4 níveis, e não cria expectativas supervisórias novas. Ele destaca alucinações sobre tarifas, taxas, status de conta ou políticas. Para um banco brasileiro, o framework serve de benchmark para governança de chatbots e agentes: limitar representações automáticas, exigir verificação em contextos de maior impacto e revisar contratos de fornecedores de IA.",
+          "source": "OCC / Greenberg Traurig (GT Alert)",
+          "sourceCode": "BIS",
+          "tag": "IA Generativa",
+          "themeId": "ia",
+          "date": "04/11/2026 (análises de 13–25/11/2026)",
+          "relevance": "alto",
+          "confidence": "alto",
+          "normRef": "OCC Bulletin 2026-54",
+          "metric": "16 componentes, 6 pilares, 4 níveis de classificação por consequência",
+          "url": "https://www.gtlaw.com/en/insights/2026/11/occ-issues-ai-supervisory-framework-for-generative-and-agentic-systems"
+        },
+        {
+          "title": "BIS Quarterly Review (dez/2026): correção de ações de IA e custo de financiamento de tomadores ligados a IA",
+          "body": "O BIS Quarterly Review de dezembro de 2026 descreve uma queda das ações de empresas de IA em meio a maior volatilidade. As ações ligadas a IA caíram 6% desde o início do período e mais de 14% desde o pico do início de outubro. O BIS Bulletin nº 141, de 3/12/2026, aponta que tomadores de menor rating e alguns ligados a IA foram os mais afetados pelo aumento do custo de financiamento. Para bancos brasileiros, isso reforça a necessidade de mapear exposições indiretas a IA e datacenters, inclusive via crédito corporativo, mercado de capitais e funding em moeda estrangeira, e de incluí-las em testes de estresse.",
+          "source": "BIS Quarterly Review / BIS Bulletin 141",
+          "sourceCode": "BIS",
+          "tag": "Regulação IA & BIS",
+          "themeId": "ia",
+          "date": "03–07/12/2026",
+          "relevance": "alto",
+          "confidence": "alto",
+          "normRef": "BIS Quarterly Review Dec 2026; BIS Bulletin No 141",
+          "metric": "Ações de IA: -6% no período e mais de -14% desde o pico de outubro",
+          "url": "https://www.bis.org/publications/qr-202612.pdf"
+        },
+        {
+          "title": "Fed SR 26-2 e explicabilidade em crédito: lacuna regulatória para IA generativa e agêntica",
+          "body": "Em 17/4/2026 as agências bancárias federais dos EUA emitiram o SR 26-2 para substituir o SR 11-7. O SR 26-2 reduziu o escopo e excluiu IA generativa e agêntica. A ECOA e a Regulation B continuam exigindo a divulgação dos principais motivos de uma decisão adversa de crédito. A tese publicada em novembro/2026 é uma evidence map revisada por pares, não uma norma. Para bancos brasileiros, a implicação é manter reason codes por decisão e documentação de explicabilidade nos modelos de crédito (compatível com a LGPD, art. 20), sem esperar uma norma específica do BCB.",
+          "source": "MDPI – Journal of Risk and Financial Management (evidence map) / Federal Reserve",
+          "sourceCode": "BIS",
+          "tag": "Explainability (XAI)",
+          "themeId": "ia",
+          "date": "2026 (publicação recente; SR 26-2 de 17/04/2026)",
+          "relevance": "médio",
+          "confidence": "alto",
+          "normRef": "SR 26-2 (Fed), OCC Bulletin 2026-13, FIL-15-2026, ECOA/Reg B",
+          "metric": "SR 26-2 exclui IA generativa e agêntica do escopo",
+          "url": "https://www.mdpi.com/2227-7072/14/11/292/pdf"
+        },
+        {
+          "title": "Concentração em fornecedores de IA vira vetor de risco cibernético sistêmico (ESRB, BoE, Fed)",
+          "body": "Em junho de 2026 o ESRB citou 'dependências de um número limitado de provedores de IA' como uma das quatro áreas de enfraquecimento da resiliência. O FPC do Bank of England afirmou em novembro de 2026 que uma única fraqueza pode afetar várias firmas e FMIs ao mesmo tempo. O Financial Stability Report do Fed de novembro de 2026 registrou o risco de ataque de atores estatais ou de danos causados por modelos de IA de fronteira. A síntese é da Cloud Security Alliance (4/12/2026), fonte secundária. Para bancos brasileiros, isso reforça a necessidade de planos de substituição de provedores de IA e de cenários de falha comum nos testes de resiliência da Res. CMN 4.893/2021.",
+          "source": "Cloud Security Alliance (síntese de ESRB, BoE e Fed)",
+          "sourceCode": "BIS",
+          "tag": "Cibersegurança & IA",
+          "themeId": "ia",
+          "date": "jun–dez/2026 (nota de 04/12/2026)",
+          "relevance": "alto",
+          "confidence": "médio",
+          "normRef": "BoE FSR nov/2026; ESRB warning jun/2026; Fed FSR nov/2026",
+          "metric": "Relatório de dependências à BoE a partir de mar/2027",
+          "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-financial-supervisors-ai-common-vulnerabil/"
+        },
+        {
+          "title": "BC mapeia IA no SFN e vê risco de concentração em fornecedores, sem norma específica",
+          "body": "Carlos André de Melo Alves, coordenador do Denor/BC, alertou no Zetta Summit 2026 que contratar o mesmo fornecedor de IA pode gerar risco de concentração. A avaliação vem de um mapeamento preliminar em curso. Segundo a reportagem, o tema da nuvem já é coberto pela Res. CMN 4.893/2021, mas não há norma específica de IA. O PL 2.338/2023 está na Câmara em comissão especial, aguardando parecer do relator. A matéria é de 2/9/2026, fora da janela de 30 dias, mas segue válida para o monitoramento do tema. Na prática, os bancos devem aplicar a 4.893 ao inventário de provedores de IA e documentar rotas de saída e diversificação.",
+          "source": "Letsmoney (cobertura do Zetta Summit 2026)",
+          "sourceCode": "BCB",
+          "tag": "Regulação IA & BIS",
+          "themeId": "ia",
+          "date": "02/09/2026 (fora da janela de 30 dias)",
+          "relevance": "médio",
+          "confidence": "médio",
+          "normRef": "Res. CMN 4.893/2021; PL 2.338/2023",
+          "metric": "Sem norma específica de IA; mapeamento do BC em resultado preliminar",
+          "url": "https://www.letsmoney.com.br/noticias/bc-risco-concentracao-fornecedores-ia/"
+        },
+        {
+          "title": "Res. BCB 567/2026: transparência no crédito pessoa física e pressão sobre governança algorítmica",
+          "body": "A Resolução BCB 567, de 4/5/2026, reforça a transparência e a disponibilização de informações mínimas aos clientes pessoa física nas operações de crédito. A análise da Sharp Fintech afirma que fintechs que usam IA em análise ou oferta de crédito precisarão evoluir a governança algorítmica e a transparência dos modelos. Essa leitura é do comentarista, pois a norma não trata expressamente de viés algorítmico, e o item está fora da janela de 30 dias, sendo incluído por ser a referência brasileira mais próxima encontrada. Na prática, os bancos devem testar modelos de crédito e de oferta para impacto desigual por perfil e manter trilhas de auditoria das decisões automatizadas.",
+          "source": "The Sharp Fintech (análise da Res. BCB 567/2026)",
+          "sourceCode": "BCB",
+          "tag": "Viés Algorítmico",
+          "themeId": "ia",
+          "date": "04/05/2026 (fora da janela de 30 dias)",
+          "relevance": "médio",
+          "confidence": "médio",
+          "normRef": "Res. BCB 567/2026",
+          "metric": "",
+          "url": "https://www.thesharpfintech.com/resolucao-bcb-567-26-mais-do-que-compliance-regulatorio/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,16 @@
 {
-  "atualizado": "04/12, 15:50",
+  "atualizado": "07/12, 20:40",
   "edicoes": [
+    {
+      "data": "2026-12-07",
+      "foco": "Risco de IA",
+      "manchete": "Nos últimos 30 dias, o destaque foi o OCC (EUA) criar um framework de supervisão para IA generativa e agêntica, enquanto o BIS passou a tratar a IA como risco de mercado e de financiamento. No Brasil, o BC ainda não tem ",
+      "editorias": 1,
+      "itens": 6,
+      "temas": [
+        "Risco de IA"
+      ]
+    },
     {
       "data": "2026-12-04",
       "foco": "Risco Climático",
