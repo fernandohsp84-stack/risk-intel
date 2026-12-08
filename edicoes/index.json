@@ -1,6 +1,16 @@
 {
-  "atualizado": "07/12, 20:40",
+  "atualizado": "08/12, 18:49",
   "edicoes": [
+    {
+      "data": "2026-12-08",
+      "foco": "Risco de Modelo",
+      "manchete": "Nos últimos 30 dias, o BCB avançou nas normas de capital de mercado (Res. BCB 592) e de infraestrutura (Res. BCB 613), que elevam o ônus de provar a robustez de modelos. Lá fora, a pauta de governança de modelos e stress",
+      "editorias": 1,
+      "itens": 6,
+      "temas": [
+        "Risco de Modelo"
+      ]
+    },
     {
       "data": "2026-12-07",
       "foco": "Risco de IA",
