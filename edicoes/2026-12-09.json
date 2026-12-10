@@ -1,0 +1,99 @@
+{
+  "data": "2026-12-09",
+  "edicao": "Risco de Crédito",
+  "foco": "Risco de Crédito",
+  "gerado": "09/12, 21:40",
+  "manchete": "Nos últimos 30 dias, o CMN alterou a Res. 4.966 (Res. CMN 5.346/2026, vigência a partir de 1/1/2027), e o BCB detalhou travas de oferta de crédito a pessoas em risco de superendividamento. O Serasa Experian mostra renegociações em alta (+18% no ano), baixa capacidade de pagamento dos devedores e uma ferramenta de cobrança com IA para PMEs.",
+  "editorias": [
+    {
+      "themeId": "credito",
+      "titulo": "Risco de Crédito",
+      "itens": [
+        {
+          "title": "Res. CMN 5.346/2026 altera arts. 71-A e 81 da Res. CMN 4.966/2021, com vigência a partir de 1º/jan/2027",
+          "body": "A Res. CMN 5.346, de 19/11/2026, dá nova redação à Res. CMN 4.966/2021. Os arts. 71-A e 81 têm vigência própria, e os demais dispositivos entram em vigor em 1º/1/2027. O trecho consultado não detalha o conteúdo das mudanças, então o jurídico e a contabilidade devem ler o texto integral e mapear o impacto em políticas contábeis, Cadoc/Cosif e notas explicativas antes do fechamento de 2026.",
+          "source": "CMN (via Barros Assessoria)",
+          "sourceCode": "CMN",
+          "tag": "Res. BCB 4.966",
+          "themeId": "credito",
+          "date": "19/nov/2026 (vigência 1º/jan/2027)",
+          "relevance": "alto",
+          "confidence": "médio",
+          "normRef": "Res. CMN 5.346/2026 (altera Res. CMN 4.966/2021)",
+          "metric": "Vigência: 1º/1/2027 para a maioria dos dispositivos",
+          "url": "https://www.barrosassessoria.com.br/legislacoes/2026/11/25/resolucao-cmn-no-5346-de-19-11-2026.html"
+        },
+        {
+          "title": "Fim em 31/dez/2026 da faculdade de usar a taxa efetiva repactuada em operações reestruturadas (Res. 4.966)",
+          "body": "A norma facultou, até 31/12/2026, o uso da taxa de juros efetiva repactuada na apuração dos fluxos de operações reestruturadas. A Res. BCB 352/2023 é a norma operacional da 4.966 e define os critérios de mensuração e as carteiras de provisão mínima. Se a faculdade não for prorrogada, as reestruturadas passam a ter fluxos e provisão calculados de outra forma a partir de 2027, o que pode elevar a PCLD em carteiras renegociadas. Confira se a Res. CMN 5.346/2026 ou norma posterior alterou esse prazo, pois a fonte é secundária.",
+          "source": "Matera (análise da Res. 4.966)",
+          "sourceCode": "CMN",
+          "tag": "PCLD & Provisionamento",
+          "themeId": "credito",
+          "date": "Prazo: 31/dez/2026",
+          "relevance": "alto",
+          "confidence": "médio",
+          "normRef": "Res. CMN 4.966/2021; Res. BCB 352/2023",
+          "metric": "Prazo da faculdade: 31/12/2026",
+          "url": "https://www.matera.com/br/blog/ifrs-e-os-desafios-da-resolucao-4966/"
+        },
+        {
+          "title": "Res. BCB 602/2026: veda oferta ativa de crédito a pessoas em risco de superendividamento sem autorização prévia (vigência 31/mar/2027)",
+          "body": "A Res. BCB 602 proíbe ofertas ativas de empréstimo a pessoas com risco de endividamento excessivo sem autorização prévia, específica e inequívoca do titular. Os canais de atendimento deverão ter uma opção simples e clara para o cliente recusar anúncios e ofertas ativas individuais de crédito. Os modelos de propensão e de scoring de marketing precisam passar a identificar clientes vulneráveis ou superendividados, e as campanhas de pré-aprovado devem ser filtradas por essa flag antes de 31/3/2027.",
+          "source": "BCB (via Mixvale)",
+          "sourceCode": "BCB",
+          "tag": "Concessão & Scoring",
+          "themeId": "credito",
+          "date": "Dez/2026 (publicação) — vigência 31/mar/2027",
+          "relevance": "alto",
+          "confidence": "alto",
+          "normRef": "Res. BCB 602/2026",
+          "metric": "Vigência: 31/3/2027",
+          "url": "https://www.mixvale.com.br/2026/12/04/consumidor-podera-bloquear-propagandas-de-credito-a-partir-de-31-de/"
+        },
+        {
+          "title": "Serasa Experian: demanda de PF por crédito +17,1% em 12 meses (jul/2026), puxada por renda de 1–2 SM (+38,8%)",
+          "body": "A busca por crédito cresceu 17,1% em 12 meses até julho, e consumidores com renda de 1 a 2 salários mínimos lideraram, com alta de 38,8%. Os brasileiros destinam em média 74,6% da renda a contas básicas, fatura do cartão e pagamento de dívidas. Para PJ, a página de indicadores do Serasa mostra demanda com variação mensal de 0,4% em set/2026 (indicador baseado em consultas a CNPJs). Os dados de PF têm mais de 30 dias, mas são os mais recentes detalhados encontrados; a demanda concentrada na baixa renda, com orçamento comprometido, pede cortes de score e de limite mais conservadores nessa faixa.",
+          "source": "Serasa Experian",
+          "sourceCode": "SERASA",
+          "tag": "Concessão & Scoring",
+          "themeId": "credito",
+          "date": "Jul/2026 (PF); set/2026 (PJ)",
+          "relevance": "médio",
+          "confidence": "alto",
+          "normRef": "",
+          "metric": "Demanda PF +17,1% (12m até jul/2026); renda 1–2 SM +38,8%; 74,6% da renda comprometida; PJ +0,4% m/m (set/2026)",
+          "url": "https://www.serasaexperian.com.br/sala-de-imprensa/indicadores/busca-dos-brasileiros-por-credito-cresceu-17-por-cento--no-acumulado-de-12-meses-ate-julho-aponta-serasa-experian/"
+        },
+        {
+          "title": "Serasa: 18,27 milhões de consumidores renegociaram dívidas até 4/nov/2026 (+18% a/a), mas 67% exigem descontos de 90% ou mais",
+          "body": "Entre 1º/jan e 4/nov/2026, mais de 18,27 milhões de pessoas fecharam acordos pelo Serasa, perto dos 18,46 milhões de todo 2025 e cerca de 18% acima do mesmo período do ano anterior. Para 53% dos entrevistados da pesquisa, a parcela que conseguem assumir é de até R$ 100 por mês, e 67% dizem precisar de descontos de pelo menos 90% para quitar uma dívida. A capacidade de pagamento é muito baixa, então a recuperação no varejo bancário tende a vir com haircuts profundos e parcelas pequenas, o que pressiona os modelos de LGD e a recuperação esperada na PCLD.",
+          "source": "Serasa Experian (pesquisa e Serasa Limpa Nome)",
+          "sourceCode": "SERASA",
+          "tag": "Inadimplência",
+          "themeId": "credito",
+          "date": "Jan–4/nov/2026",
+          "relevance": "alto",
+          "confidence": "alto",
+          "normRef": "",
+          "metric": "18,27 mi de consumidores com acordo (+18%); 53% pagam até R$100/mês; 67% exigem desconto ≥90%",
+          "url": "https://www.gaz.com.br/renegociacao-de-dividas-cresce-18-em-2026-aponta-serasa/"
+        },
+        {
+          "title": "Serasa Recupera lança agente de IA para cobrança de PMEs: recuperação de 30–40% e ticket médio de R$ 931 (PF) e R$ 1.550 (PJ)",
+          "body": "A Serasa Experian lançou um agente de IA que analisa o Score do devedor e os dados da dívida para recomendar cobrança amigável ou negativação, para devedores PF ou PJ. As comunicações sobre pagamentos em aberto tiveram índices de recuperação entre 30% e 40%, somando R$ 30 milhões recuperados até novembro. O valor médio negociado foi de R$ 931 para pessoas físicas e R$ 1.550 para pessoas jurídicas. Como benchmark, a segmentação de estratégia de cobrança por score e perfil da dívida é um caminho para elevar a recuperação em carteiras de ticket baixo, mas os números cobrem apenas as PMEs da plataforma e não são comparáveis diretamente às carteiras bancárias.",
+          "source": "Serasa Experian (via MobileTime)",
+          "sourceCode": "SERASA",
+          "tag": "Recuperação de Crédito",
+          "themeId": "credito",
+          "date": "2–3/dez/2026",
+          "relevance": "médio",
+          "confidence": "alto",
+          "normRef": "",
+          "metric": "Recuperação 30–40%; R$ 30 mi recuperados até nov/2026; ticket médio R$ 931 (PF) e R$ 1.550 (PJ)",
+          "url": "https://www.mobiletime.com.br/noticias/02/12/2026/serasa-experian-agente/"
+        }
+      ]
+    }
+  ]
+}
