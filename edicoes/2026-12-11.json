@@ -1,0 +1,99 @@
+{
+  "data": "2026-12-11",
+  "edicao": "Risco Climático",
+  "foco": "Risco Climático",
+  "gerado": "11/12, 00:07",
+  "manchete": "Nos últimos 30 dias, as buscas não retornaram nenhuma norma nova do BCB, CMN, BCBS ou NGFS além das já publicadas. O que há de aplicável é o calendário de transição do GRSAC (dados abertos na data-base de dez/2026), a base vigente da PRSAC e do gerenciamento de riscos, e o uso de cenários NGFS de curto prazo, de stress tests e da divulgação do BCBS como referências internacionais. Vários itens têm fonte secundária ou data anterior à janela, e isso está sinalizado em confidence e date.",
+  "editorias": [
+    {
+      "themeId": "climatico",
+      "titulo": "Risco Climático",
+      "itens": [
+        {
+          "title": "PRSAC: Res. CMN 4.945/2021 e Res. BCB 331/2023 continuam como base normativa",
+          "body": "A Res. CMN 4.945/2021 e a Res. BCB 331/2023 são a base normativa da PRSAC e das ações com vistas à sua efetividade. A PRSAC deve ser unificada para as instituições de um mesmo conglomerado prudencial, e as ações devem ser monitoradas continuamente e avaliadas por critérios claros e verificáveis quanto à sua contribuição para a efetividade da política. Na prática, o banco deve manter uma PRSAC única por conglomerado, com indicadores verificáveis de efetividade das ações, pois a nova regra do GRSAC passa a exigir divulgação quantitativa a partir de 2027.",
+          "source": "BCB (texto da Res. CMN 4.945) / Observatório BC / Guia SAC",
+          "sourceCode": "CMN",
+          "tag": "PRSAC & Res. CMN 4.945",
+          "themeId": "climatico",
+          "date": "Vigente; comentário publicado em nov/2026",
+          "relevance": "médio",
+          "confidence": "médio",
+          "normRef": "Res. CMN 4.945/2021; Res. BCB 331/2023",
+          "metric": "PRSAC unificada por conglomerado prudencial; ações monitoradas com critérios verificáveis",
+          "url": "https://esgreen.com.br/prsac-drsac-grsac-bacen/"
+        },
+        {
+          "title": "GRSAC: exigência de dados abertos na data-base de dez/2026 sob a Res. BCB 139/2021",
+          "body": "A Res. BCB 139/2021, alterada pela Res. BCB 445/2024, exige a divulgação do Relatório GRSAC em formato de dados abertos a partir da data-base de dezembro de 2026, e a divulgação é obrigatória para as instituições dos segmentos S1 a S4. A Res. BCB 139 será revogada, e a revogação em bloco entra em vigor em 1º de janeiro de 2027; portanto o ciclo de dez/2026 é o último sob a regra antiga, e os relatórios são divulgados até 90 dias após a data-base de 31 de dezembro. Na prática, os bancos S1–S4 precisam fechar até março/2027 o GRSAC de dez/2026 já com dados abertos, conforme as especificações do BCB, e preparar em paralelo a migração para o novo padrão.",
+          "source": "BCB (Res. BCB 139 e 445) via LegisWeb",
+          "sourceCode": "BCB",
+          "tag": "GRSAC & Res. BCB 139",
+          "themeId": "climatico",
+          "date": "Data-base dez/2026 (divulgação até mar/2027)",
+          "relevance": "alto",
+          "confidence": "alto",
+          "normRef": "Res. BCB 139/2021; Res. BCB 445/2024",
+          "metric": "Dados abertos exigidos a partir da data-base dez/2026; prazo de divulgação de 90 dias",
+          "url": "https://www.legisweb.com.br/legislacao/?id=470679"
+        },
+        {
+          "title": "Riscos social, ambiental e climático na estrutura de gerenciamento: Res. CMN 4.557/2017 e 4.943/2021",
+          "body": "Os GRSAC de 2025, publicados em março/2026, observam a Res. CMN 4.557/2017 e a Res. CMN 4.943/2021. Os riscos físico e de transição entram no gerenciamento por meio das regras que incluem os riscos social, ambiental e climático entre os que devem ser identificados, mensurados, avaliados, monitorados, reportados, controlados e mitigados, e as bases de dados de risco operacional devem registrar perdas operacionais relacionadas a esses riscos. Na prática, o banco deve manter classificação de eventos de perda por canal físico (eventos extremos) e de transição (mudança de política e de mercado), alimentando RAS, ICAAP e GRSAC.",
+          "source": "BCB / CMN (normativos); GRSAC BBVA Brasil mar/2026; Demarest",
+          "sourceCode": "CMN",
+          "tag": "Risco Físico e de Transição",
+          "themeId": "climatico",
+          "date": "Vigente; aplicação em relatórios de mar/2026",
+          "relevance": "médio",
+          "confidence": "médio",
+          "normRef": "Res. CMN 4.557/2017; Res. CMN 4.943/2021; Res. BCB 265/2022",
+          "metric": "Base de perdas operacionais com marcação de perdas associadas a risco social, ambiental e climático",
+          "url": "https://www.bbvacib.com/wp-content/uploads/2026/03/GRSAC_BBVA_Brasil_2025.pdf"
+        },
+        {
+          "title": "NGFS: cenários de curto prazo (2025–2030) como insumo de stress test e análise de resiliência",
+          "body": "Em maio de 2025 o NGFS publicou seus primeiros cenários de curto prazo, com quatro trajetórias de 3 a 5 anos que modelam métricas como probabilidade de default setorial e ajustes de valuation de ações. A edição atualizada do Guia de Análise de Cenários Climáticos do NGFS dá ênfase aos cenários de curto prazo. Segundo fonte secundária, o NGFS é uma das três fontes de cenários citadas pelo ISSB para a análise de resiliência do parágrafo 22 da IFRS S2; um banco brasileiro pode usar os cenários de curto prazo para estimar PD setorial (agro, energia) em horizonte compatível com o planejamento de capital.",
+          "source": "NGFS (ngfs.net) e fontes secundárias",
+          "sourceCode": "FSB",
+          "tag": "Cenários NGFS",
+          "themeId": "climatico",
+          "date": "Mai/2025 (cenários); guia atualizado; referência em out–nov/2026",
+          "relevance": "alto",
+          "confidence": "médio",
+          "normRef": "NGFS Short-term Climate Scenarios; NGFS Guide on Climate Scenario Analysis; IFRS S2 par. 22",
+          "metric": "Horizonte 2025–2030; 4 trajetórias de curto prazo com PD setorial",
+          "url": "https://www.ngfs.net/en/press-release/ngfs-publishes-updated-guide-climate-scenario-analysis"
+        },
+        {
+          "title": "Divergência internacional em stress tests climáticos: BCE obrigatório, Fed/OCC/FDIC retirando princípios",
+          "body": "Segundo fonte secundária, o BCE exige que os bancos da área do euro participem de seus exercícios de stress test climático, e os resultados alimentam a avaliação supervisória de capital, enquanto em outubro de 2025 Fed, OCC e FDIC retiraram os princípios de risco climático para grandes bancos. Em 16 de janeiro de 2026 o BCE concluiu seu plano de 2024–2025 para clima e natureza. Na prática, bancos brasileiros com subsidiárias na UE ou nos EUA devem manter a capacidade de stress test climático no nível exigido pelo supervisor da jurisdição mais rígida, sem reduzir o escopo do ICAAP no Brasil.",
+          "source": "BCE; Continuuiti (fonte secundária)",
+          "sourceCode": "BIS",
+          "tag": "Stress Test Climático",
+          "themeId": "climatico",
+          "date": "Out/2025–fev/2026 (contexto vigente em dez/2026)",
+          "relevance": "médio",
+          "confidence": "médio",
+          "normRef": "",
+          "metric": "BCE: participação obrigatória; Fed/OCC/FDIC: princípios retirados em out/2025",
+          "url": "https://continuuiti.com/blog/ngfs-scenarios/"
+        },
+        {
+          "title": "BCBS: framework de divulgação Pilar 3 de riscos climáticos (voluntário) com base no TCFD e ponte para ISSB/IFRS S2",
+          "body": "Em 13 de junho de 2025 o BCBS publicou o framework de divulgação de riscos financeiros relacionados ao clima, que é inteiramente voluntário. O framework final substitui o conceito de projeções por metas, e os requisitos qualitativos se baseiam amplamente nas recomendações do TCFD. Para um banco brasileiro, o framework serve de referência técnica para as tabelas quantitativas do novo GRSAC, já que a revisão do BCB segue recomendações do BCBS e da IFRS Foundation, sem criar obrigação adicional.",
+          "source": "BIS/BCBS (via Mayer Brown e Climate-X); Correio Braziliense",
+          "sourceCode": "BIS",
+          "tag": "ISSB / IFRS S2 & TCFD",
+          "themeId": "climatico",
+          "date": "Jun/2025 (referência vigente; sem nova edição na janela de 30 dias)",
+          "relevance": "médio",
+          "confidence": "médio",
+          "normRef": "BCBS – Disclosure of climate-related financial risks (consulta BCBS d560; framework final jun/2025)",
+          "metric": "Framework voluntário; metas no lugar de projeções; qualitativo baseado no TCFD",
+          "url": "https://www.mayerbrown.com/en/insights/publications/2025/06/out-with-a-whimper-bcbs-publishes-climate-disclosure-framework"
+        }
+      ]
+    }
+  ]
+}
