@@ -1,0 +1,99 @@
+{
+  "data": "2026-12-12",
+  "edicao": "Risco de IA",
+  "foco": "Risco de IA",
+  "gerado": "12/12, 00:05",
+  "manchete": "Nos últimos 30 dias, o risco cibernético de agentes de IA ficou mensurável (Group-IB) e o supervisor norte-americano voltou o foco para viés e monitoramento de justiça em crédito. O FSB já fixou 12 práticas globais, e o Brasil continua sem norma específica de IA, apoiado em LGPD, CMN 4.893 e no PL 2.338/2023 ainda em tramitação.",
+  "editorias": [
+    {
+      "themeId": "ia",
+      "titulo": "Risco de IA",
+      "itens": [
+        {
+          "title": "Group-IB 'Heist on Autopilot': agentes de IA invadem bancos e empresas de pagamento",
+          "body": "O relatório Heist on Autopilot, publicado em 10/12/2026, achou evidência de intrusões conduzidas por IA em 54 organizações financeiras entre agosto e início de dezembro, contra apenas uma no 1º semestre de 2026. Desde setembro, houve invasões por agentes de IA em 10 bancos e 16 empresas de pagamento, com 6 bancos e 9 instituições de pagamento confirmados como comprometidos. O número de servidores com frameworks de ataque de IA subiu de 6.728 para 12.491 (+86%) em um mês, o que pede revisão imediata da Res. CMN 4.893/2021 (política cibernética) com cenários de ataque autônomo, ajuste de detecção e integração entre equipes de segurança e de fraude.",
+          "source": "Group-IB (relatório Heist on Autopilot)",
+          "sourceCode": "FEBRABAN",
+          "tag": "Cibersegurança & IA",
+          "themeId": "ia",
+          "date": "10/12/2026",
+          "relevance": "alto",
+          "confidence": "alto",
+          "normRef": "Res. CMN 4.893/2021 (referência de aderência; o relatório não é norma)",
+          "metric": "54 instituições financeiras atingidas (vs. 1 no 1S26); 12.491 servidores com frameworks de ataque (+86% em 30 dias)",
+          "url": "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/"
+        },
+        {
+          "title": "FSB finaliza 12 Sound Practices para adoção responsável de IA",
+          "body": "O FSB publicou o relatório final Sound Practices for Responsible Adoption of AI, após a consulta de junho de 2026, com 12 práticas de governança e gestão de risco ao longo do ciclo de vida da IA. O documento é de 15/10/2026 e não vinculante, mas o FSB recomenda fortemente que conselhos e alta administração o usem na estratégia, na adoção tecnológica e na gestão de risco. Embora seja de outubro (fora da janela de 30 dias, mas com análises jurídicas recentes), ele é a referência global provável para a futura norma do BCB; o banco deve mapear as 12 práticas contra sua política de risco de modelo e de terceiros.",
+          "source": "Financial Stability Board",
+          "sourceCode": "FSB",
+          "tag": "Regulação IA & BIS",
+          "themeId": "ia",
+          "date": "15/10/2026 (análises em dez/2026)",
+          "relevance": "alto",
+          "confidence": "alto",
+          "normRef": "FSB, Sound Practices for Responsible Adoption of AI – Final report (15/10/2026)",
+          "metric": "12 práticas de governança e ciclo de vida; instrumento não vinculante",
+          "url": "https://www.fsb.org/2026/10/fsb-finalises-sound-practices-for-the-responsible-adoption-of-artificial-intelligence-ai/"
+        },
+        {
+          "title": "Fed (Barr): proxies de dados alternativos, monitoramento de justiça e disputa de decisões de crédito por IA",
+          "body": "O governador Michael Barr pediu procedimentos de contestação acessíveis, monitoramento contínuo de justiça (fairness) e registros detalhados de como os modelos de IA são validados. O Fed alertou que dados de aluguel e emprego usados na concessão podem funcionar como proxies de práticas de crédito injustas. Para bancos brasileiros que usam dados alternativos e Open Finance em scoring, a implicação é testar proxies de discriminação, guardar a versão do modelo usada em cada decisão e preparar trilha de contestação, o que também se liga ao art. 20 da LGPD.",
+          "source": "PYMNTS (discurso de Michael Barr, Federal Reserve)",
+          "sourceCode": "BIS",
+          "tag": "Viés Algorítmico",
+          "themeId": "ia",
+          "date": "nov/2026 (matéria de 18/11/2026)",
+          "relevance": "alto",
+          "confidence": "médio",
+          "normRef": "",
+          "metric": "",
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/federal-reserve-michael-barr-ai-warning-puts-bank-credit-denials-under-scrutiny/"
+        },
+        {
+          "title": "Explicabilidade em crédito: Reg B sem 'effects test' e vigência da CCD2 na UE",
+          "body": "O 'effects test' da Regulation B foi removido a partir de 21/07/2026, mas os deveres de explicação do ECOA seguem inalterados. A Diretiva (UE) 2023/2225 (CCD2) passou a valer em 20/11/2026. No Brasil, o §1º do art. 20 da LGPD já obriga o controlador a informar critérios e procedimentos da decisão automatizada, então bancos com operação ou clientes nos EUA/UE precisam de razões de recusa reproduzíveis por modelo, independentemente do afrouxamento do teste de efeito.",
+          "source": "National Law Review / Amadeu e Santos",
+          "sourceCode": "BCB",
+          "tag": "Explainability (XAI)",
+          "themeId": "ia",
+          "date": "20/11/2026",
+          "relevance": "médio",
+          "confidence": "médio",
+          "normRef": "Diretiva (UE) 2023/2225 (CCD2); Reg B/ECOA; LGPD art. 20 §1º",
+          "metric": "Reg B: teste de efeito removido em 21/07/2026; CCD2 vigente em 20/11/2026",
+          "url": "https://natlawreview.com/article/ai-credit-decisions-2027-what-lenders-still-have-explain-after-reg-b-rollback"
+        },
+        {
+          "title": "ABA: IA generativa e agêntica ampliam riscos de privacidade, credenciais e exploração de vulnerabilidades",
+          "body": "Alguns modelos generativos conseguem identificar e explorar vulnerabilidades de software com rapidez, deixando as organizações com a tarefa de coordenar correções e defesas. A IA agêntica cria riscos de segurança e privacidade quando clientes fornecem credenciais de acesso a empresas de IA, e algumas instituições passaram a bloquear agentes de IA e a revisar contratos de conta. Para um banco brasileiro, a lição é definir política para agentes de terceiros agindo em contas de clientes (autenticação, consentimento e responsabilidade contratual), que hoje não tem norma própria do BCB.",
+          "source": "ABA Banking Journal",
+          "sourceCode": "FEBRABAN",
+          "tag": "IA Generativa",
+          "themeId": "ia",
+          "date": "dez/2026",
+          "relevance": "médio",
+          "confidence": "alto",
+          "normRef": "",
+          "metric": "",
+          "url": "https://bankingjournal.aba.com/2026/12/emerging-risks-of-ai-for-banks/"
+        },
+        {
+          "title": "PL 2.338/2023 segue na Câmara: BCB como regulador setorial e crédito como alto risco",
+          "body": "O PL 2.338/2023, aprovado no Senado em 10/12/2024, aguardava em outubro de 2026 o parecer do relator na Comissão Especial da Câmara. O texto designa a ANPD como autoridade central, com reguladores setoriais, entre eles o Banco Central para IA financeira. A comparação com o AI Act mostra que sistemas de crédito de alto risco (Anexo III) só têm obrigações a partir de 2 de dezembro de 2027, o que dá ao banco uma janela para montar inventário de modelos, avaliação de impacto algorítmico e governança antes da regra setorial do BCB.",
+          "source": "Barbieri Advogados / Plugged",
+          "sourceCode": "BCB",
+          "tag": "Regulação IA & BIS",
+          "themeId": "ia",
+          "date": "out–dez/2026",
+          "relevance": "médio",
+          "confidence": "médio",
+          "normRef": "PL 2.338/2023",
+          "metric": "Aprovado no Senado em 10/12/2024; AI Act Anexo III (crédito) em 02/12/2027",
+          "url": "https://www.barbieriadvogados.com/regulamentacao-inteligencia-artificial-brasil/"
+        }
+      ]
+    }
+  ]
+}
