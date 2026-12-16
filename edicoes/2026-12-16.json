@@ -1,0 +1,99 @@
+{
+  "data": "2026-12-16",
+  "edicao": "Risco de Crédito",
+  "foco": "Risco de Crédito",
+  "gerado": "16/12, 01:40",
+  "manchete": "Nos últimos 30 dias, os indicadores do Serasa Experian bateram novos recordes: 84,6 milhões de consumidores inadimplentes em out/2026 e 9% de inadimplência no agro no 2T26. O BCB mostra juros altos nas famílias e a norma de renegociação rural (Res. CMN 5.330/2026) já encerrada. A leitura de provisões sob a Res. CMN 4.966 exige separar o efeito da regra do efeito do ciclo.",
+  "editorias": [
+    {
+      "themeId": "credito",
+      "titulo": "Risco de Crédito",
+      "itens": [
+        {
+          "title": "Res. CMN 4.966: degrau de ~R$ 82 bi no estoque de provisões em jan/2025 precisa ser isolado do ciclo",
+          "body": "Análise publicada em dez/2026 sobre o ciclo de crédito brasileiro (fonte secundária, não regulatória) separa a mudança de regra da deterioração cíclica. Ela aponta que a Res. 4.966 elevou o estoque de provisão a partir de jan/2025 em cerca de R$ 82 bilhões. O gráfico retira esse efeito das variações de 2025 para separar a mudança de regra do movimento de ciclo. Na prática, ao comparar cobertura e custo do crédito entre períodos, o banco deve neutralizar esse degrau contábil, para não atribuir ao ciclo o que veio da regra.",
+          "source": "Substack (A. Schiuma) – 'Crédito no Brasil: o ciclo chegou ao volume'",
+          "sourceCode": "FEBRABAN",
+          "tag": "PCLD & Provisionamento",
+          "themeId": "credito",
+          "date": "dez/2026",
+          "relevance": "médio",
+          "confidence": "médio",
+          "normRef": "Res. CMN 4.966/2021",
+          "metric": "~R$ 82 bi de aumento no estoque de provisão em jan/2025 por efeito da norma",
+          "url": "https://alejandroschiuma.substack.com/p/credito-no-brasil-o-ciclo-chegou"
+        },
+        {
+          "title": "Serasa Experian: 84,6 milhões de consumidores inadimplentes em out/2026 e 9,5 milhões de empresas negativadas",
+          "body": "Os Indicadores Econômicos do Serasa Experian, com período de out/2026, trazem os dados mais recentes de PF e PJ. O indicador de consumidores chegou a 84,6 milhões, 51,3% da população adulta. O Mapa da Inadimplência aponta R$ 611 bilhões em dívidas, com média de R$ 7.225,61 por pessoa. O Brasil chega ao fim de 2026 com 9,5 milhões de empresas negativadas. Quase dois em cada três inadimplentes têm dívidas com instituições financeiras. Para a carteira bancária, isso aponta para estresse de alavancagem e não de renda, como diz a economista do Serasa citada na cobertura do CCX Summit. A recomendação é reforçar a análise de capacidade de pagamento e o monitoramento de Estágio 2 em PF.",
+          "source": "Serasa Experian – Indicadores Econômicos / Mapa da Inadimplência",
+          "sourceCode": "SERASA",
+          "tag": "Inadimplência",
+          "themeId": "credito",
+          "date": "out/2026 (divulgado até 3/dez/2026)",
+          "relevance": "alto",
+          "confidence": "alto",
+          "normRef": "",
+          "metric": "84,6 mi consumidores (51,3% dos adultos); R$ 611 bi; ticket médio R$ 7.225,61; 9,5 mi empresas negativadas",
+          "url": "https://www.serasaexperian.com.br/conteudos/indicadores-economicos/"
+        },
+        {
+          "title": "Serasa Experian: inadimplência rural atinge 9% no 2T26 e crédito rural encolhe mais de 25% no 1S26",
+          "body": "Dois levantamentos do Serasa Experian divulgados em 9/dez/2026 tratam do agro. A inadimplência da população rural chegou a 9% no 2T26, o maior nível da série iniciada em 2023. O indicador subiu 1,2 p.p. em 12 meses e 0,2 p.p. frente ao 1T26. A concessão de crédito rural encolheu na primeira metade de 2026. Para bancos com exposição ao agro, o quadro combina menos originação e mais atraso, o que pressiona provisões de perda esperada e pede revisão de limites e garantias por porte de produtor, já que grandes proprietários estão em 10,6%.",
+          "source": "Serasa Experian via SAFRAS & Mercado / AgFeed",
+          "sourceCode": "SERASA",
+          "tag": "Inadimplência",
+          "themeId": "credito",
+          "date": "9/dez/2026 (dados do 2T26)",
+          "relevance": "alto",
+          "confidence": "alto",
+          "normRef": "",
+          "metric": "9,0% inadimplência rural (+1,2 p.p. a/a); crédito rural >-25% no 1S26; grandes proprietários 10,6%",
+          "url": "https://safras.com.br/inadimplencia-do-agronegocio-chega-a-9-no-segundo-trimestre-maior-nivel-da-serie-aponta-serasa-experian"
+        },
+        {
+          "title": "BCB – Estatísticas Monetárias e de Crédito (27/nov/2026): juros de 62,6% a.a. nas famílias e alta no pessoal não consignado",
+          "body": "A nota do BCB de 27/nov/2026, com dados de out/2026, atualiza o quadro de concessão e preço. O crédito total cresceu 7,8% em 12 meses, com 9,1% no crédito a PF e 5,8% a PJ. No crédito livre às famílias, a taxa média foi de 62,6% a.a., com destaque para o aumento de 2,9 p.p. no crédito pessoal não consignado. A inadimplência do crédito livre ficou em 6,7% da carteira. A combinação de taxas altas e atraso crescente exige recalibrar políticas de corte de score e precificação por risco, sobretudo no pessoal não consignado e no consignado privado, cuja inadimplência dobrou em um ano segundo agregador de dados do BCB e do Serasa.",
+          "source": "Banco Central do Brasil – Nota para a Imprensa, Estatísticas Monetárias e de Crédito",
+          "sourceCode": "BCB",
+          "tag": "Concessão & Scoring",
+          "themeId": "credito",
+          "date": "27/nov/2026 (dados de out/2026)",
+          "relevance": "alto",
+          "confidence": "alto",
+          "normRef": "",
+          "metric": "Crédito total +7,8% a/a; PF +9,1%; taxa média PF livre 62,6% a.a.; inadimplência crédito livre 6,7%",
+          "url": "https://aprendervalor.bcb.gov.br/content/estatisticas/hist_estatisticasmonetariascredito/202611_Texto_de_estatisticas_monetarias_e_de_credito.pdf"
+        },
+        {
+          "title": "Res. CMN 4.966/2021: novos indicadores de endividamento não geram correspondência automática com classificação contábil",
+          "body": "Newsletter de gestão de risco de nov/2026 (fonte secundária) trata da integração de novos indicadores de endividamento aos critérios da Res. CMN 4.966. Ela afirma que mais informação sobre endividamento pode aprimorar os modelos de perdas esperadas. Segundo o texto, a integração deve respeitar as metodologias próprias de reconhecimento e mensuração, sem criar correspondência automática entre restrição de concessão e classificação contábil. Para os bancos, isso sugere manter separados o motor de política de crédito e a lógica de estágios (1, 2 e 3). Os dados novos devem alimentar os modelos de PD/LGD, e não o rebaixamento mecânico de estágio. A norma específica que originou os indicadores não foi identificada na busca.",
+          "source": "Lista de Riscos (Beehiiv) – análise das novas regras do BC",
+          "sourceCode": "BCB",
+          "tag": "Res. BCB 4.966",
+          "themeId": "credito",
+          "date": "nov/2026",
+          "relevance": "médio",
+          "confidence": "médio",
+          "normRef": "Res. CMN 4.966/2021",
+          "metric": "",
+          "url": "https://listaderiscos.beehiiv.com/p/as-novas-regras-do-banco-central-e-a-transforma-o-da-gest-o-do-risco-de-cr-dito-no-brasil"
+        },
+        {
+          "title": "Res. CMN 5.330/2026 e MP 1.376/2026: crédito para renegociação de dívidas rurais com contratação até 12/nov/2026",
+          "body": "A página do Serasa Experian explica que a MP 1.376/2026 autoriza as novas linhas e que a Res. CMN 5.330/2026 regulamenta a contratação. A resolução fixa 12/nov/2026 como data-limite para contratar essas operações. A comprovação das perdas é feita por laudo de profissional habilitado, e a instituição pode pedir um segundo laudo se houver indícios de irregularidade. Com a janela encerrada, bancos com carteira rural devem apurar o efeito das liquidações e amortizações em PCLD e recuperação, e tratar as operações remanescentes em atraso com a política de renegociação e reestruturação. O Serasa informa recuperação média de 12 meses de 57,1% (PF) e 42,3% (PJ), sem data de referência confirmada.",
+          "source": "Serasa Experian – conteúdo sobre MP 1.376/2026 e Res. CMN 5.330",
+          "sourceCode": "CMN",
+          "tag": "Recuperação de Crédito",
+          "themeId": "credito",
+          "date": "nov/2026 (prazo encerrado em 12/nov/2026)",
+          "relevance": "médio",
+          "confidence": "médio",
+          "normRef": "Res. CMN 5.330/2026; MP 1.376/2026",
+          "metric": "Prazo final 12/nov/2026; laudo técnico obrigatório; recuperação Serasa (média 12m, sem data) PF 57,1% / PJ 42,3%",
+          "url": "https://www.serasaexperian.com.br/conteudos/mp-1376-novo-credito-para-renegociar-dividas-rurais/"
+        }
+      ]
+    }
+  ]
+}
