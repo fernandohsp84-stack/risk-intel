@@ -1,0 +1,133 @@
+{
+  "data": "2026-12-17",
+  "edicao": "Risco de Mercado e Liquidez",
+  "foco": "Risco de Mercado e Liquidez",
+  "gerado": "17/12, 13:20",
+  "manchete": "Nos últimos 30 dias, o destaque no Brasil é a Res. BCB 613/2026, que endurece os modelos de margem das contrapartes centrais de derivativos. A análise técnica da Res. BCB 592/2026 (IRRBB e carteira de negociação) e a divergência internacional do FRTB completam o quadro. Não encontrei fonte primária recente sobre VaR & Backtesting, então essa tag não tem item. Nos últimos 30 dias, o BCB editou a Res. BCB 614/2026, que fixa a metodologia do LCRS para S3/S4, e o BIS publicou o WP 1394 com um toolkit global de stress de liquidez. Para funding, a Consulta Pública 131/2026 propõe regras para a distribuição de CDBs e similares. Não encontrei norma ou documento novo sobre NSFR nesse período.",
+  "editorias": [
+    {
+      "themeId": "mercado",
+      "titulo": "Risco de Mercado",
+      "itens": [
+        {
+          "title": "Res. BCB 613/2026: margens mais conservadoras e reavaliação de risco a cada 20 minutos nas CCPs",
+          "body": "A Resolução BCB 613, de 3/12/2026, está em vigor desde 7/12/2026 e obriga as contrapartes centrais a reavaliar o risco de todas as posições em aberto a cada vinte minutos. Também exige marcação a mercado intradia e chamadas de margem intradiárias diante de mudanças relevantes e repentinas, e usa horizontes de encerramento conservadores, inclusive em estresse. O prazo de adequação vai até 31/03/2027, e o BC revogou a redução do requisito mínimo por pedido fundamentado; bancos e participantes de câmaras devem esperar chamadas de margem mais voláteis e rever o planejamento de liquidez e colateral para derivativos.",
+          "source": "Banco Central do Brasil (via Atlas Público/DOU; JOTA; Brasil em Folhas)",
+          "sourceCode": "BCB",
+          "tag": "Derivativos",
+          "themeId": "mercado",
+          "date": "03/12/2026 (vigência 07/12/2026)",
+          "relevance": "alto",
+          "confidence": "alto",
+          "normRef": "Res. BCB 613/2026 (altera Res. BCB 304/2023)",
+          "metric": "Reavaliação de risco a cada 20 min; prazo de adequação até 31/03/2027",
+          "url": "https://atlaspublico.com.br/regulacao/bcb/resolucao-bcb-613-2026"
+        },
+        {
+          "title": "Res. BCB 592/2026: recalibração dos choques padronizados de IRRBB da Circ. 3.876",
+          "body": "A Resolução BCB 592, de 30/09/2026, altera cinco normas prudenciais, entre elas a Circ. 3.876/2018, e a mudança nos choques de IRRBB vale a partir da publicação. Onze choques do IRRBB subiram, assim como quatro dos seis ponderadores alterados no Anexo II-A; a análise técnica de mercado foi publicada em novembro, por isso a norma entra neste radar, embora seja anterior à janela de 30 dias. Os bancos devem recalcular o ΔEVE/ΔNII com os novos choques, o que tende a elevar a sensibilidade medida da carteira bancária, e revisar os limites internos e a divulgação (a validação direta no texto oficial do BCB ainda é recomendada).",
+          "source": "FBM Educação / MAPS (análise da norma do BCB)",
+          "sourceCode": "BCB",
+          "tag": "IRRBB",
+          "themeId": "mercado",
+          "date": "30/09/2026 (DOU 02/10/2026; análises em nov/2026)",
+          "relevance": "alto",
+          "confidence": "médio",
+          "normRef": "Res. BCB 592/2026; Circ. 3.876/2018",
+          "metric": "11 choques de IRRBB elevados",
+          "url": "https://fbmeducacao.com.br/blog/resolucao-bcb-592-frtb-irrbb/"
+        },
+        {
+          "title": "Res. BCB 592/2026: nova condição de classificação na carteira de negociação e RWADRC",
+          "body": "A Res. BCB 592/2026 altera as Resoluções BCB 111/2021, 313/2023 e 470/2025 e as Circulares 3.876 e outras. Ela exige alinhamento entre a classificação contábil e o modelo de negócio, muda o tratamento de instrumentos estruturados e os critérios dos ponderadores de risco; também exclui do cálculo os hedges de fluxo de caixa que protegem o risco cambial de compromissos futuros de contratos de serviços vigentes. Antes do início do bloco da Res. 470 em 1/1/2027, as tesourarias precisam revisar a fronteira carteira de negociação/bancária para instrumentos a valor justo no resultado e reprocessar o RWADRC dos estruturados.",
+          "source": "MAPS (análise da Res. BCB 592/2026), 05/11/2026",
+          "sourceCode": "BCB",
+          "tag": "Carteira de Negociação",
+          "themeId": "mercado",
+          "date": "30/09/2026 (análise de 05/11/2026)",
+          "relevance": "alto",
+          "confidence": "médio",
+          "normRef": "Res. BCB 592/2026; Res. BCB 111/2021; Res. BCB 313/2023; Res. BCB 470/2025",
+          "metric": "Gatilho de ponderador de 100% no RWADRC para estruturados (conforme análise secundária)",
+          "url": "https://www.maps.com.br/resolucao-bcb-592-carteira-negociacao-rwadrc/"
+        },
+        {
+          "title": "FRTB: divergência internacional (UE, Reino Unido, EUA) frente ao início brasileiro em 1/1/2027",
+          "body": "O ato delegado da Comissão Europeia registra que o Reino Unido deve aplicar a abordagem padronizada do FRTB em 2027 e os modelos internos em 2028, enquanto os EUA reapresentaram o Basel III em 19/03/2026 sem data clara. A PRA propôs adiar o FRTB-IMA para 1/1/2028, e todos os respondentes apoiaram o adiamento; essas decisões são anteriores aos últimos 30 dias, mas servem de contexto para o painel FEBRABAN GRisc de 17/11 sobre FRTB e a Res. BCB 470. Para bancos brasileiros com operações globais, a assimetria de calendário afeta a comparabilidade de capital e o planejamento de modelos internos e do método padronizado.",
+          "source": "Comissão Europeia (ato delegado CRR); Bank of England PS1/26",
+          "sourceCode": "BIS",
+          "tag": "FRTB",
+          "themeId": "mercado",
+          "date": "jan–jun/2026 (contexto); painel GRisc em 17/11/2026",
+          "relevance": "médio",
+          "confidence": "alto",
+          "normRef": "PRA PS1/26; Regulamento (UE) 575/2013 (CRR), ato delegado 2026",
+          "metric": "IMA no Reino Unido em 1/1/2028; abordagem padronizada em 2027",
+          "url": "https://finance.ec.europa.eu/document/download/d7962418-d7d8-4d03-a999-ec760637a67c_en?filename=crr-delegated-act-2026-3647_en.pdf"
+        }
+      ]
+    },
+    {
+      "themeId": "liquidez",
+      "titulo": "Risco de Liquidez",
+      "itens": [
+        {
+          "title": "Res. BCB 614/2026 fixa a metodologia de cálculo do LCRS para S3/S4, com mínimo de 70% em jul/2027",
+          "body": "O BC editou a Resolução BCB 614 com a metodologia do LCRS para instituições S3 e S4 dos Tipos 1 e 3, publicada em 10/12/2026. O LCRS é a razão entre ativos líquidos de alta qualidade e saídas líquidas de caixa em 30 dias, e o mínimo será de 70% a partir de 1º de julho de 2027 e de 100% a partir de 1º de julho de 2028. Bancos S3/S4 que captam do público devem calibrar já o estoque de ativos de alta liquidez, a classificação dos depósitos e o sistema de cálculo, para chegar a 70% em jul/2027.",
+          "source": "Banco Central do Brasil (via Atlas Público)",
+          "sourceCode": "BCB",
+          "tag": "LCR",
+          "themeId": "liquidez",
+          "date": "10/12/2026",
+          "relevance": "alto",
+          "confidence": "alto",
+          "normRef": "Res. BCB 614/2026",
+          "metric": "LCRS mínimo de 70% (01/07/2027) e 100% (01/07/2028)",
+          "url": "https://atlaspublico.com.br/bcb/noticias/bc-define-calculo-do-lcrs-e-exige-liquidez-minima-de-70pct-109832"
+        },
+        {
+          "title": "BIS WP 1394: toolkit global de stress de liquidez top-down alerta para a premissa de 30 dias do LCR",
+          "body": "O BIS Working Paper nº 1394, de novembro/2026, apresenta testes de stress de liquidez prontos para uso em bancos e sistemas bancários, calibrados pelo LCR de Basileia III. A ferramenta é gratuita e interativa, cobre quase 13.000 bancos comerciais em mais de 100 economias, com dados desde 2006, e a cobertura do paper destaca que corridas digitais podem ocorrer em horas, além do horizonte de 30 dias do LCR. Um banco brasileiro pode usar o toolkit como benchmark externo do stress interno e acrescentar cenários de run-off acelerado em canais digitais e PIX, além do horizonte regulatório do LCR.",
+          "source": "BIS Working Papers",
+          "sourceCode": "BIS",
+          "tag": "Stress de Liquidez",
+          "themeId": "liquidez",
+          "date": "Nov/2026",
+          "relevance": "alto",
+          "confidence": "alto",
+          "normRef": "BIS Working Paper No. 1394",
+          "metric": "Cobertura de ~13.000 bancos, mais de 100 economias, ~US$ 170 tri em ativos",
+          "url": "https://www.bis.org/publications/working-paper-1394-ready-run-global-liquidity-stress-tests-banks-and-banking-systems.pdf"
+        },
+        {
+          "title": "Consulta Pública 131/2026: BCB/CMN propõem critérios para distribuição de CDBs e outros produtos de captação",
+          "body": "BC e CMN colocaram em consulta pública a minuta de resolução conjunta (CP nº 131/2026) com critérios para a distribuição de produtos de captação, como os CDBs. A consulta não altera, por ora, as condições dos produtos já emitidos nem a cobertura do FGC, mas a análise de mercado aponta que limites à remuneração paga pelo emissor podem alterar o modelo das plataformas abertas e o custo de captação dos bancos médios. As tesourarias devem mapear a dependência de plataformas de distribuição e simular o impacto no custo de funding e na concentração de captação, em conjunto com o regime de FGC da Res. CMN 5.295/2026.",
+          "source": "Microanalysis – Highlight Regulatório (Nov/2026)",
+          "sourceCode": "BCB",
+          "tag": "Funding & Captação",
+          "themeId": "liquidez",
+          "date": "Nov/2026",
+          "relevance": "alto",
+          "confidence": "médio",
+          "normRef": "Consulta Pública 131/2026 (BCB/CMN)",
+          "metric": "",
+          "url": "https://www.microanalysis.com.br/highlight-regulatorio-1a-edicao-de-novembro-2026/"
+        },
+        {
+          "title": "Res. CMN 5.296/2026 e Res. BCB 560/2026: base normativa que a BCB 614 complementa, ao lado do regime de liquidez da Res. CMN 4.616",
+          "body": "As Resoluções CMN 5.296/2026 e BCB 560/2026, editadas de forma complementar, estendem o LCR ao Segmento 2 e criam o LCRS para S3 e S4 autorizados a captar do público. A Res. BCB 614 de dez/2026 dá a metodologia de cálculo desse arcabouço, mas as fontes consultadas não confirmam o dispositivo exato em que a Res. CMN 4.616 foi alterada, por isso a confiança é média. Compliance e Risco de Liquidez devem fazer o de-para entre a 4.616 vigente e os novos normativos, pelo segmento de enquadramento, antes dos marcos de 2027.",
+          "source": "Merc Group (análise das Res. CMN 5.296 e BCB 560)",
+          "sourceCode": "CMN",
+          "tag": "Res. CMN 4.616",
+          "themeId": "liquidez",
+          "date": "Abr/2026 (complementada em 10/12/2026)",
+          "relevance": "médio",
+          "confidence": "médio",
+          "normRef": "Res. CMN 5.296/2026; Res. BCB 560/2026",
+          "metric": "S1: LCR+NSFR; S2: LCR; S3/S4 com captação: LCRS",
+          "url": "https://www.mercgroup.com.br/insights/liquidez-lcr-lcrs-cmn-5296-bcb-560-segmento-s2-s3-s4-ativos-alta-liquidez-indicador-monitoramento-controles-auditoria"
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,17 @@
 {
-  "atualizado": "16/12, 16:49",
+  "atualizado": "17/12, 13:20",
   "edicoes": [
+    {
+      "data": "2026-12-17",
+      "foco": "Risco de Mercado e Liquidez",
+      "manchete": "Nos últimos 30 dias, o destaque no Brasil é a Res. BCB 613/2026, que endurece os modelos de margem das contrapartes centrais de derivativos. A análise técnica da Res. BCB 592/2026 (IRRBB e carteira de negociação) e a div",
+      "editorias": 2,
+      "itens": 8,
+      "temas": [
+        "Risco de Mercado",
+        "Risco de Liquidez"
+      ]
+    },
     {
       "data": "2026-12-16",
       "foco": "Risco de Crédito",
