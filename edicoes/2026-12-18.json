@@ -1,0 +1,99 @@
+{
+  "data": "2026-12-18",
+  "edicao": "Risco Climático",
+  "foco": "Risco Climático",
+  "gerado": "18/12, 13:06",
+  "manchete": "Nos últimos 30 dias o eixo regulatório brasileiro foi a preparação operacional para a data-base de dez/2026 (leiaute do DRSAC) e para o novo GRSAC, em vigor em 01/01/2027. No plano internacional, a NGFS prepara uma nova versão dos cenários de longo prazo, o ISSB flexibilizou as regras de emissões financiadas no IFRS S2 e supervisores asiáticos publicaram stress tests de risco físico.",
+  "editorias": [
+    {
+      "themeId": "climatico",
+      "titulo": "Risco Climático",
+      "itens": [
+        {
+          "title": "DRSAC: novo leiaute do documento 2030 vigora na data-base de dez/2026",
+          "body": "A IN BCB 694/2025 (23/12/2025) põe em vigor, a partir da data-base de dezembro de 2026, novas instruções de preenchimento e novo leiaute do documento 2030 (DRSAC). Entre as mudanças estão os códigos de avaliação \"05\" a \"09\" nas tags RiscSoc, RiscAmb, RiscClimFis e RiscClimTrans, os tipos 04 a 06 em RiscClimFis e a troca de MitRiscClimFis por AtenRisc. Para o banco, a remessa de dez/2026 exige adaptar o leiaute e os classificadores internos que sustentam a PRSAC (Res. CMN 4.945/2021) antes do envio, já que a nova granularidade por fator e tipo de análise afeta o processo de avaliação de risco do cliente.",
+          "source": "BCB / IN BCB 694/2025 (via LegisWeb)",
+          "sourceCode": "BCB",
+          "tag": "PRSAC & Res. CMN 4.945",
+          "themeId": "climatico",
+          "date": "23/12/2025 (vigência: data-base dez/2026)",
+          "relevance": "alto",
+          "confidence": "alto",
+          "normRef": "IN BCB 694/2025 (documento 2030 – DRSAC)",
+          "metric": "Códigos de avaliação 05–09; tipos 04–06 em RiscClimFis; tag AtenRisc substitui MitRiscClimFis",
+          "url": "https://www.legisweb.com.br/legislacao/?id=488596"
+        },
+        {
+          "title": "Tabelas CRFR2 (seca e chuva intensa) e CRFR1 Agro: exigência de dado geolocalizado da carteira",
+          "body": "A Res. BCB 586/2026 (DOU 04/09/2026) lista as tabelas CRFR1 (emissões financiadas por setor), CRFR2 Seca (exposições por setor e região) e CRFR2 Chuva Intensa (exposições por contraparte e região). Há ainda a CRFR1 Agro, que abre a carteira agropecuária por cultura, rebanho e região, e as CRFR2 classificam a sensibilidade das exposições por município. A vigência é 01/01/2027, e as instituições S4, que tinham uma tabela obrigatória, passam a ter 3. O banco precisa geocodificar contrapartes e garantias e fechar a metodologia de emissões financiadas antes da primeira divulgação, que será escalonada por segmento.",
+          "source": "BCB / LegisWeb / Nexta",
+          "sourceCode": "BCB",
+          "tag": "GRSAC & Res. BCB 139",
+          "themeId": "climatico",
+          "date": "Set/2026 (vigência 01/01/2027)",
+          "relevance": "alto",
+          "confidence": "alto",
+          "normRef": "Res. BCB 586/2026 (revoga Res. BCB 139/2021); IN BCB 772/2026",
+          "metric": "S4 passa de 1 para 3 tabelas; vigência 01/01/2027, data-base 31/12, prazo de 90 dias",
+          "url": "https://www.legisweb.com.br/legislacao/?id=500459"
+        },
+        {
+          "title": "REF mai/2026: 14,0% da carteira avaliada em risco alto quando se usa a média das dimensões RSAC",
+          "body": "O Relatório de Estabilidade Financeira do BCB (mai/2026) avalia quatro dimensões da Res. CMN 4.557: social, ambiental, climático físico e climático de transição. Quando se usa a média entre as dimensões em vez da pior avaliação, 14,0% da carteira avaliada fica em risco alto e 38,2% em risco médio. No risco de transição, a inadimplência segue como o risco financeiro mais relevante. O resultado depende do critério de agregação (pior nota ou média), então o banco deve testar a sensibilidade da classificação interna antes de comparar seu perfil com o do sistema.",
+          "source": "BCB – Relatório de Estabilidade Financeira",
+          "sourceCode": "BCB",
+          "tag": "Risco Físico e de Transição",
+          "themeId": "climatico",
+          "date": "Mai/2026",
+          "relevance": "médio",
+          "confidence": "alto",
+          "normRef": "Res. CMN 4.557/2017",
+          "metric": "14,0% da carteira em risco alto e 38,2% em risco médio (critério de média das dimensões)",
+          "url": "https://www.bcb.gov.br/content/publicacoes/ref/202605/RELESTAB202605-refPub.pdf"
+        },
+        {
+          "title": "NGFS: retratação do artigo-base de risco físico da Fase V e nova versão de longo prazo prevista para o fim de 2026",
+          "body": "O artigo Kotz et al. (2024), que fundamenta as estimativas de risco físico da Fase V dos cenários de longo prazo da NGFS, foi retratado pela revista Nature. A NGFS informa que usará uma metodologia atualizada na próxima versão dos cenários de longo prazo, a ser publicada no fim de 2026. O aviso inclui as saídas de \"Integrated Physical Damages\" do REMIND-MAgPIE. Bancos brasileiros que usam os cenários da Fase V em análises de resiliência ou ICAAP devem rever o uso das saídas de dano físico e planejar a recalibração quando a nova versão sair, já que o prazo é este mês.",
+          "source": "NGFS",
+          "sourceCode": "FSB",
+          "tag": "Cenários NGFS",
+          "themeId": "climatico",
+          "date": "Comunicado de 03/12/2025; página atualizada em 2026",
+          "relevance": "alto",
+          "confidence": "alto",
+          "normRef": "NGFS Climate Scenarios Phase V (nov/2024)",
+          "metric": "Próxima versão de longo prazo prevista para o fim de 2026; artigo-base retratado",
+          "url": "https://www.ngfs.net/en/publications-and-statistics/publications/ngfs-climate-scenarios-central-banks-and-supervisors-phase-v"
+        },
+        {
+          "title": "Stress tests de risco físico na Ásia: Coreia do Sul projeta perda adicional de ₩62,1 tri em 5 anos",
+          "body": "Em dezembro de 2026, um stress test do regulador financeiro sul-coreano indicou que bancos e seguradoras podem sofrer perdas adicionais de 62,1 trilhões de won (US$ 47 bi) em cinco anos. Em julho, o banco central de Singapura lançou sua primeira análise de cenários focada em risco físico. Segundo a Climate Bonds Initiative, os cenários NGFS ainda não vão longe o bastante. Para o Brasil, onde o BCB avança em testes de estresse climático (a fase FiBraS II vai até 2026, segundo o RIS 2025), os resultados servem de referência para calibrar choques de seca e chuva intensa nas carteiras de agro e infraestrutura. A fonte é secundária, então os números devem ser confirmados nos comunicados oficiais.",
+          "source": "Green Central Banking",
+          "sourceCode": "FSB",
+          "tag": "Stress Test Climático",
+          "themeId": "climatico",
+          "date": "Dez/2026",
+          "relevance": "médio",
+          "confidence": "médio",
+          "normRef": "",
+          "metric": "₩62,1 tri (US$ 47 bi) em perdas climáticas adicionais em 5 anos (Coreia do Sul)",
+          "url": "https://greencentralbanking.com/2026/12/15/climate-risks-echo-run-up-to-financial-crisis-says-sean-kidney/"
+        },
+        {
+          "title": "ISSB: emendas ao IFRS S2 flexibilizam emissões financiadas, com vigência em 01/01/2027",
+          "body": "As emendas finais permitem limitar o Escopo 3 – Categoria 15 às emissões financiadas, criam subtotal obrigatório de emissões financiadas e dão mais flexibilidade na escolha do sistema de classificação setorial. Bancos e seguradoras podem usar classificações alternativas, e não apenas a GICS, para abrir as emissões financiadas. As mudanças valem para períodos iniciados em 1º/01/2027, com aplicação antecipada permitida. Para bancos brasileiros, a flexibilidade de classificação setorial pode facilitar a reconciliação entre a tabela CRFR1 do GRSAC (emissões financiadas por setor) e a divulgação IFRS S2, embora a equivalência de critérios precise ser validada caso a caso.",
+          "source": "ISSB/IFRS Foundation (via XBRL International, Lexology, ESG Broadcast)",
+          "sourceCode": "BCB",
+          "tag": "ISSB / IFRS S2 & TCFD",
+          "themeId": "climatico",
+          "date": "Emitidas em dez/2025; vigência 01/01/2027",
+          "relevance": "médio",
+          "confidence": "médio",
+          "normRef": "Amendments to Greenhouse Gas Emissions Disclosures (IFRS S2)",
+          "metric": "Vigência em 01/01/2027; subtotal obrigatório de emissões financiadas na Cat. 15",
+          "url": "https://www.xbrl.org/news/issb-trims-and-tunes-ifrs-s2-on-financed-emissions/"
+        }
+      ]
+    }
+  ]
+}
