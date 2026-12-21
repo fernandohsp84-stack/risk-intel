@@ -1,0 +1,99 @@
+{
+  "data": "2026-12-21",
+  "edicao": "Risco de IA",
+  "foco": "Risco de IA",
+  "gerado": "21/12, 16:42",
+  "manchete": "Nos últimos 30 dias, o Basel Committee manteve segurança da informação e dependência de terceiros como prioridades supervisórias e passou a acompanhar a exposição de bancos a financiamentos ligados a IA. No Brasil, o prazo da Res. Conjunta 18 vence em 31/12/2026. Fora do Brasil, ganharam força a disputa sobre responsabilidade por agentes de IA, os ataques de IA a bancos e a colcha de retalhos regulatória nos EUA.",
+  "editorias": [
+    {
+      "themeId": "ia",
+      "titulo": "Risco de IA",
+      "itens": [
+        {
+          "title": "Agentes de IA de clientes: reguladores questionam cláusulas que transferem a responsabilidade por perdas ao consumidor",
+          "body": "Segundo a Reuters (reproduzida pela PYMNTS em 07/12/2026), reguladores investigam se os bancos tentam responsabilizar clientes por perdas ligadas a agentes de IA dos próprios usuários. Entre eles está a agência californiana California Business and Consumer Services Agency. Uma pesquisa do Fed de Dallas mostra que 11,4% dos bancos restringiram a atividade de agentes de IA de clientes, e 27,1% não sabem se a instituição ou o fornecedor impôs essa restrição. Para um banco brasileiro, o caso indica que é preciso definir nos contratos de internet banking e Open Finance quem responde por operações iniciadas por agentes de IA, e mapear essas operações na gestão de fraude e autenticação. A fonte é secundária e a norma é estrangeira, mas o tema deve chegar ao Brasil por meio de Pix e Open Finance.",
+          "source": "PYMNTS (citando Reuters) / Fed de Dallas",
+          "sourceCode": "FSB",
+          "tag": "IA Generativa",
+          "themeId": "ia",
+          "date": "07/12/2026",
+          "relevance": "alto",
+          "confidence": "médio",
+          "normRef": "",
+          "metric": "11,4% dos bancos restringiram agentes de IA; 27,1% não sabem se há restrição (Fed de Dallas)",
+          "url": "https://www.pymnts.com/legal/bank-regulation/2026/regulators-take-closer-look-at-banks-agentic-ai-policies/"
+        },
+        {
+          "title": "Basel Committee (18/11/2026): segurança da informação, terceiros e financiamento ligado a IA e data centers",
+          "body": "O comunicado do Basel Committee de 18/11/2026 mantém segurança da informação e dependência de terceiros como prioridades supervisórias líderes. O comitê deu atenção especial aos vínculos crescentes entre bancos e instituições financeiras não bancárias, incluindo o financiamento ligado a data centers e IA. Em outubro, segundo o GRC Report, o comitê indicou que revisará as categorias de perda de risco operacional com foco em IA e risco cibernético, sem propor um regime regulatório separado para IA. Para bancos brasileiros, o recado é que a IA será supervisionada pelos canais de risco operacional, de terceiros e de TIC, e que as exposições a data centers e a tomadores ligados a IA devem entrar no ICAAP e nos testes de estresse. Os bancos também devem esperar que o BCB incorpore esses temas em seus requisitos, já que o BCBS não deve editar norma específica de IA em 2026.",
+          "source": "BIS / Basel Committee on Banking Supervision",
+          "sourceCode": "BIS",
+          "tag": "Regulação IA & BIS",
+          "themeId": "ia",
+          "date": "18/11/2026",
+          "relevance": "alto",
+          "confidence": "alto",
+          "normRef": "Basel Committee press release, 18/11/2026",
+          "metric": "Consulta sobre os Princípios de Gestão de Risco de Liquidez (2008) prevista para dez/2026; sem norma específica de IA",
+          "url": "https://www.bis.org/media-releases/20261118-basel-committee-discusses-risks-and-vulnerabilities-faced-global-banking-system"
+        },
+        {
+          "title": "EUA: colcha de retalhos regulatória e regras estaduais para decisões automatizadas de crédito",
+          "body": "A PYMNTS (09/12/2026) relata que os reguladores federais deram mais discricionariedade aos bancos sobre IA generativa e agentes, enquanto os estados criam requisitos próprios, inclusive para decisões automatizadas que afetam o acesso a crédito. O CFPB retirou duas circulares sobre subscrição algorítmica em 2025, mas a ECOA e a Regulation B ainda exigem motivos principais específicos em recusas de crédito. Para um banco brasileiro com operação ou parceiros nos EUA, a obrigação de testar viés passa a depender da jurisdição e do caso de uso, o que exige inventário de modelos e testes de viés e de proxies por estado. No Brasil, a LGPD (art. 20) e o PL 2.338/2023 continuam sendo as referências para revisão de decisões automatizadas. O item usa fonte secundária e resume o quadro dos EUA, sem apontar uma norma estadual específica.",
+          "source": "PYMNTS",
+          "sourceCode": "FSB",
+          "tag": "Viés Algorítmico",
+          "themeId": "ia",
+          "date": "09/12/2026",
+          "relevance": "médio",
+          "confidence": "médio",
+          "normRef": "ECOA / Regulation B (EUA)",
+          "metric": "CFPB retirou 2 circulares sobre subscrição algorítmica em 2025",
+          "url": "https://www.pymnts.com/legal/2026/banks-face-a-patchwork-of-ai-rules-as-washington-pushes-adoption/"
+        },
+        {
+          "title": "Res. Conjunta 18/2025: rastreabilidade e qualidade de dados, base para IA auditável, com prazo em 31/12/2026",
+          "body": "A Resolução Conjunta nº 18 foi editada pelo CMN e pelo BCB em 28/11/2025, está em vigor desde 01/01/2026 e tem prazo final de adequação em 31/12/2026. A norma prevê rastreabilidade e controles dos dados reportados pelas instituições, além de responsabilidade de diretor estatutário pela qualidade das informações. Um estudo da BLR DATA aponta maturidade média de 1,51 (escala de 1 a 4, nível Reativo) em bancos e fintechs, e a pesquisa Febraban/Deloitte 2026 prevê R$ 50,4 bi em tecnologia, com IA e nuvem prioritárias para 84% das instituições. A norma não trata de IA diretamente. Linhagem e regras de qualidade auditáveis são, porém, pré-requisito para explicar e validar modelos, e o BCB pode testar e rejeitar dados reportados, o que atinge modelos alimentados por essas bases.",
+          "source": "BCB/CMN (via EY, TI Inside e BRA1)",
+          "sourceCode": "BCB",
+          "tag": "Explainability (XAI)",
+          "themeId": "ia",
+          "date": "28/11/2025 (norma); prazo 31/12/2026",
+          "relevance": "alto",
+          "confidence": "médio",
+          "normRef": "Resolução Conjunta nº 18/2025 (CMN/BCB)",
+          "metric": "Maturidade média de dados 1,51/4 (BLR DATA); investimento em tecnologia de R$ 50,4 bi (Febraban/Deloitte 2026)",
+          "url": "https://tiinside.com.br/26/11/2026/resolucao-do-bc-cria-corrida-tecnologica-para-instituicoes-financeiras/"
+        },
+        {
+          "title": "Ondas de ataques cibernéticos com IA contra grandes bancos dos EUA, com suspeita de atores estatais",
+          "body": "O Cybersecurity News (18/12/2026) relata uma onda de ataques movidos a IA contra alguns dos maiores bancos dos EUA, que alarmou executivos pela velocidade e sofisticação. Segundo o WSJ, vários bancos avaliaram com alta confiança que a China e outros atores estatais estariam por trás de boa parte da atividade, mas as autoridades americanas não confirmaram publicamente. O objetivo aparente seria coletar inteligência sobre o sistema financeiro, e não roubar dinheiro. Para bancos brasileiros, que seguem a Res. CMN 4.893/2021 e usam infraestrutura e fornecedores globais, isso reforça a necessidade de adaptar a detecção de intrusão a ataques automatizados e de testar os planos de resposta a incidentes. Como a atribuição ainda não foi confirmada, o item usa fonte secundária.",
+          "source": "Cybersecurity News (citando WSJ)",
+          "sourceCode": "FSB",
+          "tag": "Cibersegurança & IA",
+          "themeId": "ia",
+          "date": "18/12/2026",
+          "relevance": "alto",
+          "confidence": "médio",
+          "normRef": "",
+          "metric": "",
+          "url": "https://cybersecuritynews.com/ai-powered-cyberattacks-on-us-banks"
+        },
+        {
+          "title": "BCB: crime organizado usa IA para lavar dinheiro e o regulador reforça exigências de controle",
+          "body": "Uma diretora do BCB afirmou, segundo reportagem de nov/2026, que o crime organizado usa IA para lavar dinheiro e que os bancos têm até 31 de dezembro para adaptar sistemas. O BC desenvolve ferramentas para rastrear o caminho do dinheiro e integrou o trabalho das áreas de segurança digital, regulação e prevenção à lavagem de dinheiro. Com a Res. Conjunta 18, o BC poderá aplicar testes, rejeitar informações e determinar ajustes, e a documentação deve ficar disponível para fiscalização por pelo menos cinco anos. Para os bancos, isso exige que modelos de monitoramento de PLD/FT detectem padrões gerados por IA, como identidades sintéticas e fracionamento, e que os dados de entrada sejam rastreáveis. A fonte é jornalística e não cita uma norma de PLD nova.",
+          "source": "Agora RN (reportagem sobre declaração de diretora do BCB)",
+          "sourceCode": "BCB",
+          "tag": "Cibersegurança & IA",
+          "themeId": "ia",
+          "date": "nov/2026",
+          "relevance": "médio",
+          "confidence": "médio",
+          "normRef": "Resolução Conjunta nº 18/2025 (CMN/BCB)",
+          "metric": "Prazo de adequação em 31/12/2026; guarda da documentação por ao menos 5 anos",
+          "url": "https://agorarn.com.br/economia/inteligencia-artificial-crime-organizado-lavar-dinheiro-bc/"
+        }
+      ]
+    }
+  ]
+}

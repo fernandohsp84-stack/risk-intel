@@ -1,6 +1,16 @@
 {
-  "atualizado": "18/12, 13:06",
+  "atualizado": "21/12, 16:42",
   "edicoes": [
+    {
+      "data": "2026-12-21",
+      "foco": "Risco de IA",
+      "manchete": "Nos últimos 30 dias, o Basel Committee manteve segurança da informação e dependência de terceiros como prioridades supervisórias e passou a acompanhar a exposição de bancos a financiamentos ligados a IA. No Brasil, o pra",
+      "editorias": 1,
+      "itens": 6,
+      "temas": [
+        "Risco de IA"
+      ]
+    },
     {
       "data": "2026-12-18",
       "foco": "Risco Climático",
