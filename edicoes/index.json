@@ -1,6 +1,16 @@
 {
-  "atualizado": "21/12, 16:42",
+  "atualizado": "22/12, 14:26",
   "edicoes": [
+    {
+      "data": "2026-12-22",
+      "foco": "Risco de Modelo",
+      "manchete": "Nos últimos 30 dias, o destaque foi a orientação final do RBI (Índia) sobre risco de modelo, de 03/12/2026. No Brasil, a Res. BCB 613/2026 reforça a verificação independente dos modelos de margem das CCPs. No IFRS 9/ECL,",
+      "editorias": 1,
+      "itens": 6,
+      "temas": [
+        "Risco de Modelo"
+      ]
+    },
     {
       "data": "2026-12-21",
       "foco": "Risco de IA",

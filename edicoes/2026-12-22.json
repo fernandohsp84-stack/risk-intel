@@ -1,0 +1,99 @@
+{
+  "data": "2026-12-22",
+  "edicao": "Risco de Modelo",
+  "foco": "Risco de Modelo",
+  "gerado": "22/12, 14:26",
+  "manchete": "Nos últimos 30 dias, o destaque foi a orientação final do RBI (Índia) sobre risco de modelo, de 03/12/2026. No Brasil, a Res. BCB 613/2026 reforça a verificação independente dos modelos de margem das CCPs. No IFRS 9/ECL, bancos internacionais seguem revisando cenários prospectivos, e o BCB reafirmou os testes de estresse no REF. Itens fora da janela de 30 dias ou com conteúdo não confirmado integralmente estão sinalizados no campo confidence.",
+  "editorias": [
+    {
+      "themeId": "modelo",
+      "titulo": "Risco de Modelo",
+      "itens": [
+        {
+          "title": "RBI publica orientação final de risco de modelo: política aprovada pelo Conselho e comitê sênior para modelos de alto risco",
+          "body": "O RBI emitiu em 03/12/2026 (DoR.ORG.REC.271/26-01-001/2026-27) a versão final da Guidance on Regulatory Principles for Model Risk Management, após o rascunho de 24/06/2026. Exige política de risco de modelo aprovada pelo Conselho, cobrindo governança, apetite a risco, classificação por risco, documentação, validação independente e monitoramento contínuo. Um novo comitê sênior (MRMC) passa a aprovar os modelos de maior risco. Para um banco brasileiro, o texto é um benchmark internacional para o inventário e a tiering de modelos, sobretudo diante da exigência de validação independente da Res. BCB 555/2026. A norma é indiana e não vincula instituições brasileiras.",
+          "source": "Reserve Bank of India (via Vinod Kothari & Legal500)",
+          "sourceCode": "BIS",
+          "tag": "Governança de Modelos",
+          "themeId": "modelo",
+          "date": "03/12/2026",
+          "relevance": "alto",
+          "confidence": "alto",
+          "normRef": "RBI DoR.ORG.REC.271/26-01-001/2026-27 (PR 2026-2027/1635)",
+          "metric": "Rascunho em 24/06/2026; consulta até 24/07/2026; vigência em 01/04/2027 segundo fonte secundária",
+          "url": "https://www.legal500.com/intelligence/india/technology/rbis-final-model-risk-management-guidance-lenders-own-the-risk-of-every-model-including-ai-bought-from-vendors"
+        },
+        {
+          "title": "RBI: validação independente de todos os modelos, inclusive de fornecedores (caixa-preta) e de IA",
+          "body": "A orientação espera validação independente de cada modelo, avaliando insumos, premissas, limitações, solidez conceitual, desempenho e adequação ao uso pretendido. O texto final restringe a definição de modelo e admite validação alternativa quando o modelo do fornecedor é uma caixa-preta. Também espera tratamento de limites de explicabilidade, alucinações, viés, overfitting e concept drift. Para bancos brasileiros, a implicação é revisar o escopo da validação independente para modelos de terceiros e de IA/ML (scores de crédito, antifraude), pois a responsabilidade pelo risco permanece com a instituição. É uma referência comparativa, não uma exigência do BCB.",
+          "source": "Reserve Bank of India (via Legal500 / AK&Partners)",
+          "sourceCode": "BIS",
+          "tag": "Validação de Modelos",
+          "themeId": "modelo",
+          "date": "03/12/2026 a 10/12/2026",
+          "relevance": "alto",
+          "confidence": "alto",
+          "normRef": "RBI Guidance on Regulatory Principles for Model Risk Management, 2026; RAAI Guidance de 10/12/2026",
+          "metric": "Validação independente para 100% dos modelos, com intensidade definida por tier",
+          "url": "https://www.akandpartners.in/post/rbi-ai-guidelines-2026-faqs-on-the-raai-guidance-and-model-risk-management-mrm-for-banks-nbfcs-a"
+        },
+        {
+          "title": "Res. BCB 613/2026: séries curtas (<10 anos) nos modelos de margem e relatório de asseguração independente",
+          "body": "Quando as séries de preços forem inferiores a dez anos, os modelos de margem podem usar cenários históricos de ativos similares ou modelos quantitativos que representem de forma plausível a dinâmica de preços. A norma também permite que o BCB exija relatório de asseguração de auditores independentes para comprovar o cumprimento das exigências. Para bancos que são participantes de CCPs, ou que têm CCPs no grupo, isso aumenta a pressão por testes retrospectivos robustos com dados proxy; a leitura sobre backtesting é inferência nossa, pois o texto não usa esse termo. Fonte primária: Res. BCB 613, de 03/12/2026, em vigor desde 07/12/2026; o título mais amplo da norma já foi coberto em publicação anterior.",
+          "source": "BCB (Diário Oficial da União) / JOTA",
+          "sourceCode": "BCB",
+          "tag": "Backtesting",
+          "themeId": "modelo",
+          "date": "03/12/2026 (vigência 07/12/2026)",
+          "relevance": "médio",
+          "confidence": "médio",
+          "normRef": "Res. BCB 613/2026 (altera o regulamento da Res. BCB 304/2023)",
+          "metric": "Alterações em 8 artigos da Res. BCB 304 (a consulta pública previa 24); limiar de série de preços < 10 anos",
+          "url": "https://atlaspublico.com.br/regulacao/bcb/resolucao-bcb-613-2026"
+        },
+        {
+          "title": "BCB: testes de estresse do REF indicam capitalização adequada e liquidez confortável",
+          "body": "O Relatório de Estabilidade Financeira apresentou resultados que indicam capitalização adequada e resiliência do sistema bancário em todos os cenários simulados. O teste macroeconômico aplica cenários adversos e simula o comportamento patrimonial de cada instituição individualmente, e o BCB incorporou o contágio interfinanceiro a esse teste. Segundo o estudo citado, as instituições afetadas pelo novo requerimento mínimo de liquidez que entra em vigor em 2027 já apresentam liquidez compatível. Bancos devem calibrar seus modelos internos de estresse (ICAAP) contra os resultados e a metodologia do BCB, que são uma referência de challenger; a reportagem é de 27/10/2026, fora da janela de 30 dias.",
+          "source": "BCB – Relatório de Estabilidade Financeira (via O Povo)",
+          "sourceCode": "BCB",
+          "tag": "Stress Test",
+          "themeId": "modelo",
+          "date": "27/10/2026",
+          "relevance": "médio",
+          "confidence": "médio",
+          "normRef": "",
+          "metric": "Resultados do teste de solvência e liquidez em todos os cenários simulados; liquidez mínima em vigor em 2027",
+          "url": "https://www.opovo.com.br/noticias/economia/2026/10/27/testes-de-estresse-indicam-que-sistema-bancario-possui-capitalizacao-adequada-diz-bc.html"
+        },
+        {
+          "title": "Deutsche Bank adota quatro cenários prospectivos no ECL IFRS 9 a partir do 3T26 e revisa overlay de refinanciamento",
+          "body": "No terceiro trimestre de 2026, o Deutsche Bank introduziu uma nova abordagem de informação prospectiva (FLI) no cálculo do ECL para exposições não avaliadas individualmente. A partir do 3T26, o banco usa quatro cenários distintos como base regular das projeções prospectivas de perda de crédito. As atualizações de modelo do 3T26 foram mudanças de estimativa e geraram impacto imaterial na provisão. Para bancos brasileiros sob a Res. CMN 4.966, é um benchmark de mercado sobre número de cenários e governança de overlays pós-modelo; o relatório 6-K é de 28/10/2026, fora da janela de 30 dias.",
+          "source": "Deutsche Bank – Form 6-K (SEC)",
+          "sourceCode": "BIS",
+          "tag": "IFRS 9 & ECL",
+          "themeId": "modelo",
+          "date": "3T26 (6-K de 28/10/2026)",
+          "relevance": "médio",
+          "confidence": "alto",
+          "normRef": "IFRS 9",
+          "metric": "4 cenários prospectivos; impacto imaterial na provisão pelas atualizações do 3T26",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001159508/000115950826000044/db20261028991.htm"
+        },
+        {
+          "title": "Scotiabank: cenário-base e três alternativos no ECL IFRS 9, com julgamento especialista complementar",
+          "body": "O banco gerou um cenário-base prospectivo e três alternativos (um otimista e dois pessimistas) como insumos-chave dos modelos de provisão por perda esperada. O banco reconhece que insumos e modelos podem não captar todas as características do mercado na data das demonstrações, e que mudanças posteriores nas variáveis são incorporadas por julgamento de crédito especializado. Para bancos brasileiros, a estrutura de 4 cenários (1 base, 1 otimista, 2 pessimistas) com ajustes pós-modelo ilustra uma prática de mercado a documentar na governança do ECL. O relatório se refere a cenários de 31/07/2026, portanto está fora da janela de 30 dias.",
+          "source": "Bank of Nova Scotia – Form 6-K (SEC)",
+          "sourceCode": "BIS",
+          "tag": "IFRS 9 & ECL",
+          "themeId": "modelo",
+          "date": "3º trimestre fiscal de 2026 (cenários de 31/07/2026)",
+          "relevance": "baixo",
+          "confidence": "médio",
+          "normRef": "IFRS 9",
+          "metric": "4 cenários prospectivos (1 base, 1 otimista, 2 pessimistas)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000009631/000119312526364115/d93977dex991.htm"
+        }
+      ]
+    }
+  ]
+}
