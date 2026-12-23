@@ -1,6 +1,16 @@
 {
-  "atualizado": "22/12, 14:26",
+  "atualizado": "23/12, 14:05",
   "edicoes": [
+    {
+      "data": "2026-12-23",
+      "foco": "Risco de Crédito",
+      "manchete": "O Brasil chega ao fim de 2026 com 84,6 milhões de consumidores inadimplentes, juros elevados e menor concessão de crédito. O BCB aponta ativos problemáticos das famílias no maior nível desde 2012 na maioria das modalidad",
+      "editorias": 1,
+      "itens": 7,
+      "temas": [
+        "Risco de Crédito"
+      ]
+    },
     {
       "data": "2026-12-22",
       "foco": "Risco de Modelo",
