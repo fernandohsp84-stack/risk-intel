@@ -1,6 +1,17 @@
 {
-  "atualizado": "23/12, 14:05",
+  "atualizado": "24/12, 14:05",
   "edicoes": [
+    {
+      "data": "2026-12-24",
+      "foco": "Risco de Mercado e Liquidez",
+      "manchete": "Nos últimos 30 dias, os destaques foram a regra final do Basel III nos EUA (10/12/2026), que incluiu a revisão FRTB de risco de mercado, e o Voto 177/2026-BCB, que propõe um tratamento de derivativos no estilo LCR. Não a",
+      "editorias": 2,
+      "itens": 8,
+      "temas": [
+        "Risco de Mercado",
+        "Risco de Liquidez"
+      ]
+    },
     {
       "data": "2026-12-23",
       "foco": "Risco de Crédito",
