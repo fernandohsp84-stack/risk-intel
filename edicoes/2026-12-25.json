@@ -1,0 +1,99 @@
+{
+  "data": "2026-12-25",
+  "edicao": "Risco Climático",
+  "foco": "Risco Climático",
+  "gerado": "25/12, 14:07",
+  "manchete": "A Res. BCB 586/2026 estabeleceu novo padrão para o Relatório GRSAC, com métricas e indicadores padronizados. Em sentido contrário, a Res. CVM 244 de 29/05/2026 tornou voluntário o reporte ISSB para companhias abertas. Não encontrei normas primárias do BCB ou do BCBS sobre clima publicadas nos últimos 30 dias. Os itens abaixo são os mais relevantes de 2026 que a busca localizou e têm datas anteriores a esse período.",
+  "editorias": [
+    {
+      "themeId": "climatico",
+      "titulo": "Risco Climático",
+      "itens": [
+        {
+          "title": "Res. BCB 586/2026: novo padrão do Relatório GRSAC com métricas padronizadas e planos de transição",
+          "body": "A Resolução BCB 586 foi formalizada em 3 de setembro de 2026, e foi publicada no DOU em 4/09/2026. O Relatório GRSAC passa a reunir métricas e indicadores padronizados e traz um formato padronizado para planos de transição e metas voluntárias. Há também uma tabela de exposições a contrapartes multadas ou embargadas por órgãos ambientais federais e a detentoras de barragens de rejeitos em nível de emergência. Para os bancos, isso exige integrar bases de contrapartes (embargos do Ibama, cadastro de barragens) à governança de dados do GRSAC e alinhar a divulgação de metas e planos de transição ao novo formato.",
+          "source": "BCB (via Mundo Coop e LegisWeb)",
+          "sourceCode": "BCB",
+          "tag": "GRSAC & Res. BCB 139",
+          "themeId": "climatico",
+          "date": "03–04/09/2026",
+          "relevance": "alto",
+          "confidence": "alto",
+          "normRef": "Resolução BCB 586/2026",
+          "metric": "Tabelas CRFRA-GOV/EST/GER, CRFRB, CRFR1, CRFR2 e RSA1; exposições a contrapartes embargadas e a barragens em nível de emergência",
+          "url": "https://www.legisweb.com.br/legislacao/?id=500459"
+        },
+        {
+          "title": "CVM 244/2026 retira a obrigatoriedade do ISSB para companhias abertas, mas a CMN 5.185 mantém a exigência para instituições financeiras",
+          "body": "A Resolução CVM 244, de 29/05/2026, alterou a CVM 193 e retirou a exigência do relatório de sustentabilidade e clima nos padrões CBPS/ISSB para companhias abertas, mantendo a adoção voluntária. A Res. CMN 5.185 exige um relatório de informações financeiras de sustentabilidade com base em IFRS S1 e S2, conforme aprovados pelo CBPS. Banco listado não deve tratar a flexibilização da CVM como alívio automático, pois a exigência da CMN é separada. Recomendo confirmar o cronograma de vigência da CMN 5.185 diretamente no bcb.gov.br, porque a fonte consultada é secundária.",
+          "source": "Mattos Filho / Generation Impact",
+          "sourceCode": "CMN",
+          "tag": "ISSB / IFRS S2 & TCFD",
+          "themeId": "climatico",
+          "date": "29/05/2026 (cobertura mais recente em dez/2026)",
+          "relevance": "alto",
+          "confidence": "médio",
+          "normRef": "Resolução CVM 244/2026; Resolução CMN 5.185",
+          "metric": "Modelo pratique ou explique para companhias abertas; CBPS 01/02 sem desvios em relação ao IFRS S1/S2",
+          "url": "https://www.mattosfilho.com.br/unico/cvm-obrigatoriedade-relatorio-sustentabilidade/"
+        },
+        {
+          "title": "Estudo do BCB (abr/2026): cerca de 3% do crédito empresarial em áreas com dano esperado de inundação ≥10%",
+          "body": "Em abril de 2026, estudo divulgado pelo Banco Central apontou que cerca de 3% da carteira de crédito empresarial está em áreas com dano esperado por inundações igual ou superior a 10%. O ponto de atenção é a concentração geográfica e o potencial de perdas simultâneas em determinados territórios. O dado vem de blog secundário e não consegui confirmar o documento original no bcb.gov.br. Para os bancos, a implicação é calibrar limites de concentração geográfica e a análise de crédito para risco físico de inundação, em linha com as tabelas CRFR2 do GRSAC.",
+          "source": "BCB (reportado por Beon/FSB)",
+          "sourceCode": "BCB",
+          "tag": "Risco Físico e de Transição",
+          "themeId": "climatico",
+          "date": "abr/2026 (reportado em 2026)",
+          "relevance": "alto",
+          "confidence": "médio",
+          "normRef": "",
+          "metric": "~3% da carteira de crédito empresarial em áreas com dano esperado de inundação ≥10%",
+          "url": "https://www.beon.fsb.com.br/blog/alem-do-rotulo-como-o-clima-afeta-o-credito-e-por-que-as-regras-do-jogo-mudaram-para-os-bancos/"
+        },
+        {
+          "title": "NGFS VI: atualização de 2026 dos cenários de longo prazo focada em usabilidade e feedback de usuários",
+          "body": "Após a quinta geração de cenários (2024), o projeto NGFS VI trabalha em usabilidade e em processos de dados mais enxutos, e a atualização de 2026 incorporará melhorias metodológicas e o feedback de bancos centrais e instituições financeiras. O projeto vai de 01/01/2026 a 31/12/2026, financiado pelo Banque de France. O NGFS IIASA Scenario Explorer foi atualizado em 24 de setembro de 2026. Não confirmei a publicação da nova versão até 25/12/2026. Os bancos brasileiros devem planejar a reexecução de análises de cenário e a revisão dos insumos de stress test assim que o novo vintage sair.",
+          "source": "PIK Potsdam / NGFS",
+          "sourceCode": "BIS",
+          "tag": "Cenários NGFS",
+          "themeId": "climatico",
+          "date": "jan–dez/2026; dataset atualizado em 24/09/2026",
+          "relevance": "médio",
+          "confidence": "médio",
+          "normRef": "",
+          "metric": "Janela do projeto: 01/01/2026–31/12/2026; atualização do dataset em 24/09/2026",
+          "url": "https://www.pik-potsdam.de/en/output/projects/all/1150"
+        },
+        {
+          "title": "NGFS: relatório sobre impacto macrofinanceiro de eventos climáticos extremos e Guia 2026 para supervisores",
+          "body": "O NGFS publicou, em 19/05/2026, um relatório sobre o impacto macroeconômico e financeiro de eventos climáticos extremos. Em 21/09/2026, publicou o Guia 2026 para supervisores sobre riscos financeiros climáticos e relacionados à natureza. Confirmei apenas os títulos e as datas, não os números nem as recomendações. Para os bancos brasileiros, são insumos para calibrar choques físicos nos stress tests e comparar a prática interna com as expectativas de supervisão.",
+          "source": "NGFS",
+          "sourceCode": "FSB",
+          "tag": "Stress Test Climático",
+          "themeId": "climatico",
+          "date": "19/05/2026 e 21/09/2026",
+          "relevance": "médio",
+          "confidence": "médio",
+          "normRef": "",
+          "metric": "",
+          "url": "https://www.ngfs.net/en/press-release"
+        },
+        {
+          "title": "Basel Framework RMA60: capítulo consolidado de princípios para riscos financeiros climáticos",
+          "body": "O capítulo \"Climate-related financial risks\" do Basel Framework foi publicado em 01/01/2026 e traz princípios para a gestão desses riscos. Os bancos devem avaliar o impacto dos riscos climáticos sobre a solvência no horizonte de planejamento de capital e incluir os riscos materiais no ILAAP. Segundo o Princípio 11, os bancos devem entender o impacto dos fatores de risco climático sobre o risco operacional. Isso dá um parâmetro internacional para revisar a PRSAC (Res. CMN 4.945), a integração ao ICAAP/ILAAP e a materialidade por horizonte de tempo.",
+          "source": "BIS / Comitê de Basileia",
+          "sourceCode": "BIS",
+          "tag": "PRSAC & Res. CMN 4.945",
+          "themeId": "climatico",
+          "date": "01/01/2026",
+          "relevance": "alto",
+          "confidence": "alto",
+          "normRef": "Basel Framework RMA60",
+          "metric": "Princípios 6 e 11; avaliação de solvência no horizonte de capital e liquidez no ILAAP",
+          "url": "https://www.bis.org/committees/bcbs/basel-consolidated-guidelines/module/rma/60"
+        }
+      ]
+    }
+  ]
+}
