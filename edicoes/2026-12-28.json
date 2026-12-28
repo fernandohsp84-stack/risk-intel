@@ -1,0 +1,99 @@
+{
+  "data": "2026-12-28",
+  "edicao": "Risco de IA",
+  "foco": "Risco de IA",
+  "gerado": "28/12, 17:40",
+  "manchete": "Nos últimos 30 dias, os supervisores passaram a tratar IA generativa e agêntica pelos riscos de governança, terceiros e cibersegurança, e não com normas novas específicas. O BCB mostrou adoção ampla (760 de 1.365 instituições) com lacunas de governança e alertou para ataques acelerados por IA. Fora do Brasil, a UE adiou as regras de alto risco para dez/2027 e os EUA deixaram a IA generativa fora da orientação de risco de modelos.",
+  "editorias": [
+    {
+      "themeId": "ia",
+      "titulo": "Risco de IA",
+      "itens": [
+        {
+          "title": "EUA: SR 26-2 exclui IA generativa e agêntica, e o OCC cria roteiro de exame próprio",
+          "body": "O SR 26-2, de 17/04/2026, substituiu o SR 11-7 e exclui explicitamente a IA generativa e a agêntica. O OCC emitiu em 04/11/2026 um framework de supervisão para esses sistemas, com atenção a usos de maior consequência, como agentes de pagamento, decisão de crédito em tempo real e liberação de bloqueios de fraude. Para um banco brasileiro com operações ou parceiros nos EUA, o MRM tradicional não basta, e é preciso inventariar casos de uso generativos e agênticos e mapear controles proporcionais ao risco (a norma é de nov/2026, um pouco antes da janela de 30 dias).",
+          "source": "OCC / Federal Reserve (via Greenberg Traurig e Legal500)",
+          "sourceCode": "BIS",
+          "tag": "IA Generativa",
+          "themeId": "ia",
+          "date": "nov-dez/2026",
+          "relevance": "alto",
+          "confidence": "médio",
+          "normRef": "OCC Bulletin 2026-54; SR 26-2 / OCC Bulletin 2026-13",
+          "metric": "Framework de 20 páginas; SR 26-2 de 17/04/2026 sem escopo para IA generativa",
+          "url": "https://www.legal500.com/intelligence/united-states/finance-and-banking/occ-issues-ai-supervisory-framework-for-generative-and-agentic-systems-greenberg-traurig-llp"
+        },
+        {
+          "title": "Bank of Canada (BIS, 17/12/2026): exposição bancária ao financiamento de IA e bloqueio de agentes de terceiros",
+          "body": "No discurso de Macklem publicado pelo BIS em 17/12/2026, a exposição direta dos bancos canadenses ainda é modesta, mas cresce rápido, e os grandes bancos financiam diretamente a expansão da IA. Alguns bancos canadenses bloquearam o acesso direto de agentes de terceiros às contas de clientes até que haja formas seguras de verificar transações. Para bancos brasileiros, isso reforça duas frentes: monitorar a concentração de crédito a data centers e fundos que financiam IA, e definir política de autenticação e autorização para agentes de IA, em linha com as 12 práticas do FSB sobre governança, responsabilização clara e supervisão humana.",
+          "source": "BIS – Speeches (Bank of Canada)",
+          "sourceCode": "BIS",
+          "tag": "Regulação IA & BIS",
+          "themeId": "ia",
+          "date": "17/12/2026",
+          "relevance": "alto",
+          "confidence": "alto",
+          "normRef": "",
+          "metric": "Exposição direta dos bancos canadenses 'modesta, mas crescendo rapidamente'; 12 sound practices do FSB",
+          "url": "https://www.bis.org/speeches/20261217-financial-stability-age-ai.pdf"
+        },
+        {
+          "title": "UE: Digital Omnibus on AI adia o alto risco de crédito para 02/12/2027, e a trilha de auditoria vira o foco",
+          "body": "O Regulamento (UE) 2026/1744 moveu o prazo dos sistemas de alto risco do Anexo III, incluindo credit scoring, de 02/08/2026 para 02/12/2027. Os provedores devem manter a documentação técnica à disposição das autoridades por 10 anos (Art. 18), e o Art. 14 exige supervisão humana efetiva, com capacidade de intervir ou interromper o sistema. Para bancos brasileiros com operação na UE ou modelos de fornecedores europeus, o adiamento muda a data e não o requisito, e vale usar o prazo para estruturar linhagem de dados, logs e documentação de modelos de crédito.",
+          "source": "Regulamento (UE) 2026/1744 (via BankingNewsAI e Blend360)",
+          "sourceCode": "BIS",
+          "tag": "Explainability (XAI)",
+          "themeId": "ia",
+          "date": "dez/2026 (norma em vigor desde 27/07/2026)",
+          "relevance": "alto",
+          "confidence": "médio",
+          "normRef": "Regulamento (UE) 2026/1744; Regulamento (UE) 2024/1689, Arts. 14 e 18",
+          "metric": "Prazo: 02/08/2026 → 02/12/2027 (16 meses); retenção documental de 10 anos",
+          "url": "https://blend360.substack.com/p/eu-ai-acts-rest-test-audit-trail"
+        },
+        {
+          "title": "Colorado SB 26-189: troca do dever de evitar discriminação algorítmica por avisos e divulgação, em vigor em 01/01/2027",
+          "body": "O Colorado revogou o AI Act de 2024 e o substituiu pela SB 26-189, em vigor em 01/01/2027, para decisões automatizadas consequentes, apoiada em avisos e divulgações. A lei retira o dever específico de evitar discriminação algorítmica, mas diz que desenvolvedores e usuários continuam responsáveis pela legislação antidiscriminação existente. Para bancos brasileiros com clientes ou fintechs parceiras nos EUA, o teste de viés e a rastreabilidade de decisões continuam necessários, porque a responsabilidade passa a depender das leis existentes, e a fonte é secundária, então convém conferir o texto legal.",
+          "source": "Fairspire (AI regulation news, dez/2026)",
+          "sourceCode": "BIS",
+          "tag": "Viés Algorítmico",
+          "themeId": "ia",
+          "date": "nov-dez/2026",
+          "relevance": "médio",
+          "confidence": "médio",
+          "normRef": "Colorado SB 26-189",
+          "metric": "Vigência em 01/01/2027; regras do Procurador-Geral adotadas em 19/11/2026",
+          "url": "https://www.blackodix.com/blog/ai-regulation-eu-us-asia-2026"
+        },
+        {
+          "title": "BCB/Comef (dez/2026): IA acelera ataques e expõe falhas de controle de acesso, APIs e terceiros",
+          "body": "Em dezembro, o Comef do BC apontou que a IA acelerou os ataques contra instituições financeiras e listou falhas de controle de acesso, brechas em APIs e riscos em serviços terceirizados. Testes de intrusão aparecem em 46% das instituições e a automação de respostas a incidentes, em 31%. Na mesma linha, a Res. BCB 639/2026 (18/12/2026) alterou a Res. BCB 142/2021 sobre prevenção de fraudes em pagamentos; a ligação com IA não foi confirmada na fonte, mas o banco deve priorizar testes de intrusão, automação de resposta a incidentes e revisão de APIs e de terceiros.",
+          "source": "Finsiders Brasil (Comef/BCB) e LegisWeb",
+          "sourceCode": "BCB",
+          "tag": "Cibersegurança & IA",
+          "themeId": "ia",
+          "date": "dez/2026",
+          "relevance": "alto",
+          "confidence": "médio",
+          "normRef": "Res. BCB 639/2026 (altera Res. BCB 142/2021)",
+          "metric": "Pentest em 46% das instituições; automação de resposta a incidentes em 31%",
+          "url": "https://finsidersbrasil.com.br/noticias-sobre-fintechs/fintechs-enfrentam-aperto-regulatorio-credito-caro-e-corrida-por-ia-em-2026/"
+        },
+        {
+          "title": "BCB mapeia IA no SFN: 760 de 1.365 instituições usam, com lacunas de auditoria, controle de modelos e qualidade de dados",
+          "body": "A pesquisa de 2026 do BC considerou 1.365 instituições, ante 606 na edição de 2025, e 760 já usam IA, sendo que 91,8% declararam intenção de ampliar o uso. O levantamento aponta lacunas na auditoria, no controle de modelos e na qualidade dos dados, o que pressiona por validação e governança de modelos. Para um banco brasileiro, a expectativa é ter inventário de modelos, validação independente, documentação das decisões e dados de treinamento rastreáveis, ligando o tema ao prazo de 31/12/2026 da Res. Conjunta 18/2025.",
+          "source": "Banco Central do Brasil (via Finsiders Brasil e Amadeus & Santos)",
+          "sourceCode": "BCB",
+          "tag": "Explainability (XAI)",
+          "themeId": "ia",
+          "date": "dez/2026",
+          "relevance": "alto",
+          "confidence": "médio",
+          "normRef": "",
+          "metric": "760 de 1.365 instituições usam IA (606 na edição anterior); 91,8% pretendem ampliar",
+          "url": "https://finsidersbrasil.com.br/ia/ia-no-setor-financeiro-cresce-mostra-pesquisa-do-bc/"
+        }
+      ]
+    }
+  ]
+}

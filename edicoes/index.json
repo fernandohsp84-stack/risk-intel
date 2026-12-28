@@ -1,6 +1,16 @@
 {
-  "atualizado": "25/12, 14:07",
+  "atualizado": "28/12, 17:40",
   "edicoes": [
+    {
+      "data": "2026-12-28",
+      "foco": "Risco de IA",
+      "manchete": "Nos últimos 30 dias, os supervisores passaram a tratar IA generativa e agêntica pelos riscos de governança, terceiros e cibersegurança, e não com normas novas específicas. O BCB mostrou adoção ampla (760 de 1.365 institu",
+      "editorias": 1,
+      "itens": 6,
+      "temas": [
+        "Risco de IA"
+      ]
+    },
     {
       "data": "2026-12-25",
       "foco": "Risco Climático",
