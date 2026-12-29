@@ -1,6 +1,16 @@
 {
-  "atualizado": "28/12, 17:40",
+  "atualizado": "29/12, 14:47",
   "edicoes": [
+    {
+      "data": "2026-12-29",
+      "foco": "Risco de Modelo",
+      "manchete": "Nos últimos 30 dias, a novidade regulatória brasileira mais próxima do tema foi a Res. BCB 613/2026, sobre modelos de margem de contrapartes centrais. Na esfera internacional, a consulta do BCBS sobre IRRBB (nov/2026) e ",
+      "editorias": 1,
+      "itens": 6,
+      "temas": [
+        "Risco de Modelo"
+      ]
+    },
     {
       "data": "2026-12-28",
       "foco": "Risco de IA",

@@ -1,0 +1,99 @@
+{
+  "data": "2026-12-29",
+  "edicao": "Risco de Modelo",
+  "foco": "Risco de Modelo",
+  "gerado": "29/12, 14:47",
+  "manchete": "Nos últimos 30 dias, a novidade regulatória brasileira mais próxima do tema foi a Res. BCB 613/2026, sobre modelos de margem de contrapartes centrais. Na esfera internacional, a consulta do BCBS sobre IRRBB (nov/2026) e a orientação do FMI sobre supervisão de IFRS 9 reforçam as expectativas de validação, backtesting e governança de overlays. Vários itens são de 2026, mas anteriores à janela de 30 dias, e dependem de fontes secundárias.",
+  "editorias": [
+    {
+      "themeId": "modelo",
+      "titulo": "Risco de Modelo",
+      "itens": [
+        {
+          "title": "BCBS consulta sobre orientação de Pilar 2 para IRRBB: gestão e validação de modelos e informação supervisória",
+          "body": "Em 09/11/2026 o BCBS abriu consulta sobre orientação adicional de Pilar 2 para IRRBB, com prazo de comentários até 09/02/2027. A proposta cobre gestão e validação de modelos, stress testing, controles de IRRBB, ganhos e perdas embutidos em títulos e indicadores de resultado, e cria a 'informação supervisória' reportada pelos bancos. Essa informação daria aos supervisores dados mais estruturados sobre práticas de modelagem e validação. Para um banco brasileiro, vale fazer um gap assessment da documentação e da validação independente dos modelos de EVE/NII, incluindo premissas comportamentais, antes de fevereiro de 2027. Essa recomendação é minha inferência, não consta das fontes.",
+          "source": "BCBS (consulta de Pilar 2 sobre IRRBB), via A&O Shearman FinReg",
+          "sourceCode": "BIS",
+          "tag": "Validação de Modelos",
+          "themeId": "modelo",
+          "date": "09/11/2026 (anterior à janela de 30 dias; prazo de comentários 09/02/2027)",
+          "relevance": "alto",
+          "confidence": "médio",
+          "normRef": "BCBS – consulta sobre SRP31/SRP98 (IRRBB), com incorporação futura ao MIR20",
+          "metric": "Prazo de comentários: 09/02/2027; 5 temas de orientação adicional",
+          "url": "https://finreg.aoshearman.com/bcbs-consults-on-irrbb-additional-pillar-2-guidance"
+        },
+        {
+          "title": "FMI (TNM 2026/004): supervisores devem exigir relatórios de validação e resultados de backtesting do ECL e usar modelo challenger",
+          "body": "A nota técnica do FMI 'IFRS 9 Implementation from the Perspective of Banking Supervisors' (TNM/2026/004) trata da supervisão de modelos ECL. Ela recomenda que o supervisor exija relatórios de validação interna do modelo ECL e que as autoridades desenvolvam um modelo challenger de ECL de referência para revisar os modelos e a adequação das provisões. Também pede a comparação entre o ECL estimado e os resultados efetivos (backtesting), e aponta grande diferença entre bancos no uso de overlays gerenciais. Para bancos sob a Res. CMN 4.966, convém manter um pacote de backtesting do ECL e a justificativa dos overlays prontos para um eventual challenger do supervisor. A data exata de publicação não foi confirmada; o código do documento indica 2026.",
+          "source": "FMI – Technical Notes and Manuals 2026/004",
+          "sourceCode": "OUTRO",
+          "tag": "Backtesting",
+          "themeId": "modelo",
+          "date": "2026 (data exata não confirmada)",
+          "relevance": "alto",
+          "confidence": "médio",
+          "normRef": "IMF TNM/2026/004",
+          "metric": "",
+          "url": "https://www.imf.org/-/media/files/publications/tnm/2026/english/tnmea2026004.pdf"
+        },
+        {
+          "title": "Res. CMN 4.966: fim das disposições transitórias em 2026 e exigência de modelos ECL plenos",
+          "body": "Segundo análise da Merc Group, o modelo de perdas esperadas segue o arcabouço alinhado ao IFRS 9 e à Res. CMN 4.966, e suas disposições transitórias se encerram em 2026. A mesma consultoria cita como padrão de mercado ao menos 3 cenários macroeconômicos prospectivos (base, adverso e severo), com pesos que somam 100%, e equipes de desenvolvimento e validação independentes. Isso é interpretação de consultoria, não texto normativo, e a fonte primária do BCB não foi confirmada. Na prática, convém validar o motor de ECL, a calibração dos gatilhos de estágio e a ponderação de cenários antes do primeiro fechamento sem alívio transitório.",
+          "source": "Merc Group (análise de mercado sobre a Res. CMN 4.966)",
+          "sourceCode": "CMN",
+          "tag": "IFRS 9 & ECL",
+          "themeId": "modelo",
+          "date": "2026 (fim da transição; publicação da análise anterior a 30 dias)",
+          "relevance": "alto",
+          "confidence": "médio",
+          "normRef": "Res. CMN 4.966/2021",
+          "metric": "Mínimo de 3 cenários prospectivos (padrão de mercado segundo a consultoria)",
+          "url": "https://www.mercgroup.com.br/insights/perdas-esperadas-instituicoes-financeiras-fim-disposicoes-transitorias-2026-ecl-modelo-convergente-provisao-auditoria"
+        },
+        {
+          "title": "PRA (carta de 2026) sobre PMAs de IFRS 9: monitoramento pós-ajuste e trilhas de aprovação separadas",
+          "body": "Segundo análise publicada há cerca de 8 dias, a carta de 2026 do PRA constatou que o monitoramento posterior ao PMA era menos formalizado que o prévio, e listou como melhor prática trilhas separadas de revisão e aprovação para PMAs por evento e por problemas de desempenho do modelo. A mesma análise cita que overlays aplicados no nível do ECL total não refletem os riscos subjacentes da classificação em Stage 2, o que gera cobertura insuficiente. Não localizei a carta primária do PRA, então a data e o número da norma não estão confirmados. Para bancos brasileiros, a prática sugere que overlays sob a Res. CMN 4.966 tenham dono, gatilho de liberação e backtest próprios, separados da recalibração do modelo.",
+          "source": "RiskHub (análise sobre carta do PRA)",
+          "sourceCode": "OUTRO",
+          "tag": "Governança de Modelos",
+          "themeId": "modelo",
+          "date": "Dez/2026 (publicação da análise); carta do PRA de 2026, data exata não confirmada",
+          "relevance": "médio",
+          "confidence": "baixo",
+          "normRef": "",
+          "metric": "",
+          "url": "https://riskhub.org/blogs/common-challenges-in-overlays-in-credit-loss-forecasts-cecl-qualitative-factors-and-ifrs-9-pmas"
+        },
+        {
+          "title": "EBA: stress test 2027 com ponto de partida em 31/12/2026, cenário estático 2027-2029 e módulo climático",
+          "body": "A EBA publicou os marcos do exercício: lançamento no fim de janeiro de 2027, primeira submissão no fim de abril, segunda no fim de maio, versão final no início de julho e resultados no fim de julho, com ponto de partida em 31/12/2026. A amostra tem 63 bancos, e os cenários são aplicados em 2027-2029 sobre balanço estático. Pela primeira vez há um módulo dedicado a riscos climáticos físicos e de transição, que não afeta os resultados centrais. Para bancos brasileiros com operações na UE, o cronograma e o balanço estático servem de referência para calendarizar a validação independente dos modelos de projeção. A contagem de bancos vem de fonte secundária.",
+          "source": "EBA (via Ezelman Regulatory Radar e Lexology)",
+          "sourceCode": "OUTRO",
+          "tag": "Stress Test",
+          "themeId": "modelo",
+          "date": "09/11/2026 (metodologia final; lançamento previsto para jan/2027)",
+          "relevance": "médio",
+          "confidence": "médio",
+          "normRef": "EBA – metodologia e modelos do stress test na UE 2027",
+          "metric": "63 bancos; horizonte 2027-2029; ponto de partida 31/12/2026",
+          "url": "https://ezelman.com/regulatory-radar/eba-2027-stress-test-consultation/"
+        },
+        {
+          "title": "Res. BCB 613/2026: modelos de margem de CCPs devem cobrir 99,5% dos movimentos e reavaliar posições a cada 20 minutos",
+          "body": "A Res. BCB 613, de 03/12/2026 (DOU 07/12/2026), exige que os modelos de margem cubram perdas de pelo menos 99,5% dos movimentos esperados em todas as exposições. As contrapartes centrais devem reavaliar o risco de todas as posições em aberto a cada vinte minutos. O prazo de adequação vai até 31/03/2027. Para bancos que são participantes de compensação ou acionistas de infraestruturas, o nível de cobertura de 99,5% é o parâmetro natural de backtesting de margem, e o monitoramento de exceções e de pró-ciclicidade ganha relevância. Essa leitura é inferência minha, pois as fontes consultadas não detalham requisitos específicos de backtesting.",
+          "source": "Banco Central do Brasil (Res. BCB 613/2026, via Atlas Público e Captário)",
+          "sourceCode": "BCB",
+          "tag": "Backtesting",
+          "themeId": "modelo",
+          "date": "03/12/2026 (DOU 07/12/2026)",
+          "relevance": "médio",
+          "confidence": "alto",
+          "normRef": "Res. BCB 613/2026 (altera o regulamento anexo à Res. BCB 304/2023)",
+          "metric": "Cobertura ≥99,5% dos movimentos esperados; reavaliação a cada 20 min; adequação até 31/03/2027",
+          "url": "https://atlaspublico.com.br/regulacao/bcb/resolucao-bcb-613-2026"
+        }
+      ]
+    }
+  ]
+}
