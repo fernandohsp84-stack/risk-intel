@@ -1,6 +1,17 @@
 {
-  "atualizado": "30/12, 18:45",
+  "atualizado": "31/12, 14:45",
   "edicoes": [
+    {
+      "data": "2026-12-31",
+      "foco": "Risco de Mercado e Liquidez",
+      "manchete": "Nos últimos 30 dias, o BCB concluiu a regulamentação operacional do reporte de risco de mercado e da carteira de negociação (Res. BCB 616/2026 e IN BCB 802/2026) e fixou os parâmetros de derivativos no LCRS (Res. BCB 614",
+      "editorias": 2,
+      "itens": 8,
+      "temas": [
+        "Risco de Mercado",
+        "Risco de Liquidez"
+      ]
+    },
     {
       "data": "2026-12-30",
       "foco": "Risco de Crédito",

@@ -1,0 +1,133 @@
+{
+  "data": "2026-12-31",
+  "edicao": "Risco de Mercado e Liquidez",
+  "foco": "Risco de Mercado e Liquidez",
+  "gerado": "31/12, 14:45",
+  "manchete": "Nos últimos 30 dias, o BCB concluiu a regulamentação operacional do reporte de risco de mercado e da carteira de negociação (Res. BCB 616/2026 e IN BCB 802/2026) e fixou os parâmetros de derivativos no LCRS (Res. BCB 614/2026). Não encontrei norma brasileira nova específica sobre backtesting de VaR. A cobertura de IRRBB vem de benchmarking de mercado (Risk.net) e a de VaR e backtesting vem apenas do Basel Framework consolidado. A tag Carteira de Negociação ficou dentro do item de FRTB, porque o reporte DRTB trata das duas. Em dezembro/2026, o BCB levou ao Voto 177/2026 a calibragem dos fatores de saída do LCR/LCRS, e o CMN discutiu limites do LCRS com tolerância em estresse. O BCBS abriu consulta para revisar os Princípios de liquidez (LQY10), e o fim da isenção de IR em LCI/LCA (PL 6.155/2026) mexe no funding dos bancos. Não encontrei norma nova específica sobre NSFR nos últimos 30 dias.",
+  "editorias": [
+    {
+      "themeId": "mercado",
+      "titulo": "Risco de Mercado",
+      "itens": [
+        {
+          "title": "Res. BCB 616/2026 e IN BCB 802/2026: remessa mensal de RWASENS e RWADRC (DRTB) para S1, S2 e S3",
+          "body": "A Res. BCB 616, de 10/12/2026, dispõe sobre a remessa das informações de RWADRC (risco de crédito da carteira de negociação) e de RWASENS (sensibilidades dos instrumentos sujeitos a risco de mercado), e a IN BCB 802, de 29/12/2026, a regulamenta. A IN cria o Demonstrativo de Risco do Trading Book (DRTB, documento 2065), com data-base no último dia útil de cada mês, para instituições dos segmentos S1, S2 e S3, e entra em vigor em 1º/1/2027. Na prática, bancos desses segmentos precisam ter em 1º/1/2027 o motor de sensibilidades (abordagem padronizada, estilo FRTB) e o DRC capazes de gerar remessas mensais, com governança de dados, reconciliação com a contabilidade e classificação da carteira de negociação já ajustadas.",
+          "source": "Banco Central do Brasil (DOU / Atlas Público / Editais do Brasil)",
+          "sourceCode": "BCB",
+          "tag": "FRTB",
+          "themeId": "mercado",
+          "date": "10/12/2026 a 29/12/2026",
+          "relevance": "alto",
+          "confidence": "alto",
+          "normRef": "Res. BCB 616/2026; IN BCB 802/2026",
+          "metric": "Remessa mensal (data-base: último dia útil do mês); segmentos S1, S2 e S3; vigência em 1º/1/2027",
+          "url": "https://editaisdobrasil.com/regulatorio/ato/instrucao-normativa-bcb-n-802-de-29-de-dezembro-de-2026-753305997"
+        },
+        {
+          "title": "Res. BCB 614/2026: parâmetros finais de derivativos no cálculo do LCRS (fluxos de 30 dias, por contraparte)",
+          "body": "A Res. BCB 614, de 10/12/2026, define a metodologia do LCRS e, para derivativos, aplica 100% do somatório das estimativas líquidas de pagamentos e de entradas em até 30 dias, apurado por contraparte. Considera o exercício das opções sempre que o resultado for favorável ao titular do direito e aplica 30% da margem requerida para chamadas adicionais decorrentes de variações de mercado, além de um limiar de R$ 5 milhões de exposição corrente na dispensa de tratamento por contraparte. Para a mesa de derivativos e a tesouraria, a norma liga o risco de mercado ao de liquidez: movimentos de preço que elevam chamadas de margem passam a pesar no indicador regulatório, e os modelos de margem e de fluxo contingente precisam ser calibrados para isso.",
+          "source": "Banco Central do Brasil (DOU / Atlas Público)",
+          "sourceCode": "BCB",
+          "tag": "Derivativos",
+          "themeId": "mercado",
+          "date": "10/12/2026",
+          "relevance": "alto",
+          "confidence": "alto",
+          "normRef": "Res. BCB 614/2026",
+          "metric": "100% dos fluxos líquidos de derivativos em 30 dias por contraparte; 30% da margem requerida para chamadas adicionais; limiar de R$ 5 milhões",
+          "url": "https://atlaspublico.com.br/regulacao/dou/resolucao-bcb-n-614-de-10-de-dezembro-de-2026-1036067"
+        },
+        {
+          "title": "Benchmarking de mercado: cobertura de CSRBB sob maior escrutínio, com só um terço estendendo a análise às carteiras de crédito",
+          "body": "O Risk.net publicou em 14/12/2026 um benchmarking de risco que mostra 96% dos bancos que avaliam risco de spread de crédito fazendo-o para todas as posições em títulos, mas apenas cerca de um terço o estendendo às carteiras de empréstimos (o texto completo não foi acessado, e a análise se baseia no resumo da busca). O CSRBB é componente do arcabouço de IRRBB do BCBS (d368), embora a fonte seja jornalística e não normativa. Para um banco brasileiro, o dado serve de referência para medir a lacuna entre a cobertura do CSRBB em títulos e em crédito e para preparar a resposta caso o BCB e o BCBS ampliem a atenção a esse risco, além dos choques de taxa da Circ. 3.876.",
+          "source": "Risk.net (Risk Benchmarking), com referência ao BCBS",
+          "sourceCode": "BIS",
+          "tag": "IRRBB",
+          "themeId": "mercado",
+          "date": "14/12/2026",
+          "relevance": "médio",
+          "confidence": "médio",
+          "normRef": "BCBS d368 (IRRBB); Circ. BCB 3.876/2018",
+          "metric": "96% dos bancos cobrem todos os títulos; cerca de 1/3 estende o CSRBB à carteira de crédito",
+          "url": "https://www.risk.net/organisations/basel-committee-on-banking-supervision-bcbs"
+        },
+        {
+          "title": "Basel Framework consolidado (versão de 7/12/2026): referência vigente para backtesting e elegibilidade de modelos internos (MAR32)",
+          "body": "O BCBS atualizou em 7/12/2026 o PDF consolidado do Basel Framework (1.429 páginas), que inclui o capítulo MAR sobre cálculo de RWA de risco de mercado. Não encontrei nesta busca norma brasileira nova sobre VaR ou backtesting, e a análise de MAR32 vem de conhecimento prévio: backtesting a 99% e a 97,5% sobre 12 meses, com perda de elegibilidade do desk ao IMA se houver mais de 12 exceções a 99% ou 30 a 97,5%. Como o Brasil começou pela abordagem padronizada (Res. BCB 111/2021, alterada pela Res. BCB 592/2026), o backtesting é hoje requisito de gestão interna e de monitoramento. Vale mapear desde já os desks e criar uma trilha de exceções alinhada a MAR32 para uma eventual abordagem de modelos internos.",
+          "source": "BIS / Basel Committee on Banking Supervision",
+          "sourceCode": "BIS",
+          "tag": "VaR & Backtesting",
+          "themeId": "mercado",
+          "date": "07/12/2026",
+          "relevance": "médio",
+          "confidence": "médio",
+          "normRef": "Basel Framework MAR32 (consolidado em 07/12/2026)",
+          "metric": "Limites de exceções em 12 meses: mais de 12 a 99% ou mais de 30 a 97,5% (conteúdo não confirmado no documento)",
+          "url": "https://www.bis.org/committees/bcbs/basel-framework/basel-framework.pdf"
+        }
+      ]
+    },
+    {
+      "themeId": "liquidez",
+      "titulo": "Risco de Liquidez",
+      "itens": [
+        {
+          "title": "Voto 177/2026-BCB: fatores de saída do LCRS, com 5% sobre linhas de crédito não sacadas a varejo",
+          "body": "O Voto 177/2026–BCB, de 10/12/2026, propõe a resolução que estabelece a metodologia do LCRS e altera a Circular 3.749/2015 (LCR). A minuta prevê saída de caixa de 5% do valor não sacado em linhas de crédito irrevogáveis ou condicionalmente revogáveis em até 30 dias, quando a contraparte é cliente de varejo. Na prática, a tesouraria deve recalibrar o cálculo de saídas contingentes de varejo (limites de cartão e cheque especial) e revisar a integração dos dados diários antes da vigência do LCRS.",
+          "source": "Banco Central do Brasil (Normativos – Votos)",
+          "sourceCode": "BCB",
+          "tag": "LCR",
+          "themeId": "liquidez",
+          "date": "10/12/2026",
+          "relevance": "alto",
+          "confidence": "alto",
+          "normRef": "Voto 177/2026-BCB; Circular 3.749/2015; Res. BCB 614/2026",
+          "metric": "Saída de 5% sobre o valor não sacado de linhas de crédito a varejo",
+          "url": "https://normativos.bcb.gov.br/Votos/BCB/2026177/Voto_do_BC_177_2026.pdf"
+        },
+        {
+          "title": "Ata CMN 1.269: minuta do LCR/LCRS prevê tolerância a LCRS abaixo do mínimo em períodos de estresse",
+          "body": "A Ata da 1.269ª sessão do CMN traz a minuta de resolução que dispõe sobre os limites mínimos do LCR e do LCRS e as condições para seu cumprimento. O texto admite que as instituições apresentem LCRS abaixo dos limites em períodos de estresse financeiro, conforme análise da necessidade de liquidez e do uso dos ativos líquidos. Para os bancos menores (S3/S4), isso exige um plano documentado de uso do estoque de HQLA em estresse, que complementa o regime de liquidez da Res. CMN 4.616. O conteúdo refere-se à minuta anexa à ata, não ao texto final publicado, por isso a confiança é média.",
+          "source": "CMN – Ata da 1.269ª sessão",
+          "sourceCode": "CMN",
+          "tag": "Res. CMN 4.616",
+          "themeId": "liquidez",
+          "date": "2026 (minuta em ata do CMN)",
+          "relevance": "alto",
+          "confidence": "médio",
+          "normRef": "Ata CMN 1.269; Res. CMN 4.616; Res. CMN 5.296/2026",
+          "metric": "LCR = HQLA / saídas líquidas em 30 dias; LCRS pode ficar abaixo do mínimo em estresse",
+          "url": "https://www.bcb.gov.br/conteudo/cmn/AtasCmn/Ata_1269_CMN.pdf"
+        },
+        {
+          "title": "BCBS consulta (08/12/2026): revisão dos Princípios de Gestão do Risco de Liquidez (LQY10) com foco em choques agudos de curto prazo",
+          "body": "Em 08/12/2026, o Comitê de Basileia abriu consulta sobre mudanças pontuais nos Princípios para Gestão e Supervisão do Risco de Liquidez (LQY10), publicados em 2008. A revisão trata de choques agudos de curto prazo, do papel das facilidades de liquidez de bancos centrais, da prontidão operacional para acessá-las e da capacidade de monetizar ativos. Os bancos brasileiros devem testar a prontidão operacional para acessar as Linhas Financeiras de Liquidez do BCB e incluir cenários de choque agudo e monetização de ativos no ICAAP de liquidez e nos testes de estresse.",
+          "source": "BIS – Basel Committee on Banking Supervision",
+          "sourceCode": "BIS",
+          "tag": "Stress de Liquidez",
+          "themeId": "liquidez",
+          "date": "08/12/2026",
+          "relevance": "alto",
+          "confidence": "alto",
+          "normRef": "Basel Framework LQY10 (consulta BCBS, dez/2026)",
+          "metric": "4 temas da revisão: choques agudos, facilidades de BC, prontidão operacional e monetização de ativos",
+          "url": "https://www.bis.org/media-releases/20261208-basel-committee-publishes-targeted-review-principles-sound-liquidity-risk-management-and"
+        },
+        {
+          "title": "Fim da isenção de IR em LCI/LCA (PL 6.155/2026) gera corrida de captação em dez/2026 e muda o mix de funding",
+          "body": "O Congresso aprovou a mudança em 11/12/2026 e o governo a sancionou. As regras valem a partir de janeiro de 2027 e preservam os títulos emitidos até 31/12/2026. O estoque de CDBs chegou a R$ 3,107 trilhões, e a LCD cresceu 32% em 12 meses. O RDB subiu 20,6%, para R$ 716,8 bilhões. A tendência é de captação antecipada de letras isentas em dezembro e migração para CDB tributado em 2027, o que exige reavaliar o custo de funding, os vencimentos e as premissas de fator de fonte estável (NSFR) e de saída (LCR). Não localizei fonte primária do texto da lei, e os números do estoque vêm de imprensa especializada com dados da B3, por isso a confiança é média.",
+          "source": "InvestNews / AVNews (dados B3)",
+          "sourceCode": "FEBRABAN",
+          "tag": "Funding & Captação",
+          "themeId": "liquidez",
+          "date": "10/12/2026 a 21/12/2026",
+          "relevance": "alto",
+          "confidence": "médio",
+          "normRef": "PL 6.155/2026",
+          "metric": "Estoque de CDB de R$ 3,107 tri; LCD +32% (R$ 30 bi); RDB +20,6% (R$ 716,8 bi); IR de 5% sobre novas LCI/LCA",
+          "url": "https://investnews.com.br/investimentos/bancos-aproveitam-corrida-da-isencao-para-cortar-a-rentabilidade-de-lcis-e-lcas-quem-perde-e-o-investidor/"
+        }
+      ]
+    }
+  ]
+}
