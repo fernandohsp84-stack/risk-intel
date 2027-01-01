@@ -1,0 +1,99 @@
+{
+  "data": "2027-01-01",
+  "edicao": "Risco Climático",
+  "foco": "Risco Climático",
+  "gerado": "01/01, 14:58",
+  "manchete": "Nos últimos 30 dias, a busca não achou norma nova do BCB ou do CMN sobre risco climático. O achado primário mais recente é a atualização do NGFS Scenario Explorer (Fase V) em 22/12/2026. O restante vem de fontes secundárias, com confiança média: o PEF-clima do BCB, a agenda GRSAC/IFRS S2 para 2027 e o debate de supervisão sobre stress tests climáticos.",
+  "editorias": [
+    {
+      "themeId": "climatico",
+      "titulo": "Risco Climático",
+      "itens": [
+        {
+          "title": "PEF-clima do BCB: inadimplência como principal canal de transmissão e implicações para a PRSAC",
+          "body": "Reportagem sobre o relatório do BCB (aprox. set/2026) cita a Pesquisa de Estabilidade Financeira sobre Riscos Climáticos no SFN. Segundo a pesquisa, o risco de crédito, especialmente a inadimplência, segue como principal canal de transmissão dos riscos climáticos para a estabilidade financeira, e o regulador identificou bolsões regionais de crédito em áreas muito vulneráveis, capazes de gerar perdas correlacionadas. Para o banco, a PRSAC (Res. CMN 4.945/2021) deve tratar risco de crédito climático com limites e gatilhos por concentração geográfica; essa é minha inferência, não texto da fonte. Não localizei nos últimos 30 dias alteração da própria Res. CMN 4.945.",
+          "source": "BCB (via Letsmoney)",
+          "sourceCode": "BCB",
+          "tag": "PRSAC & Res. CMN 4.945",
+          "themeId": "climatico",
+          "date": "set/2026 (aprox.; sem norma nova nos últimos 30 dias)",
+          "relevance": "alto",
+          "confidence": "médio",
+          "normRef": "Res. CMN 4.945/2021",
+          "metric": "Inadimplência é o principal canal de transmissão; há bolsões regionais de crédito vulneráveis (sem percentual divulgado na fonte)",
+          "url": "https://www.letsmoney.com.br/banco-central/bc-relatorio-riscos-climaticos-credito-2026/"
+        },
+        {
+          "title": "GRSAC: vigência em jan/2027 e tabelas sobre contrapartes multadas/embargadas e barragens de rejeitos",
+          "body": "A Res. BCB 586 e a IN BCB 772/2026 entram em vigor em janeiro de 2027. Para risco social e ambiental, foi criada tabela com exposições a contrapartes multadas ou embargadas por órgãos ambientais federais e a detentoras de barragens de rejeitos em nível de emergência. Além disso, o BCB exige tabelas padronizadas para os Segmentos S1 a S4 (governança, estratégia, gestão de risco e métricas). O banco precisa cruzar a base de embargos do Ibama e o cadastro de barragens com a carteira de crédito antes da primeira divulgação na nova estrutura.",
+          "source": "BCB / LegisWeb / IBGC",
+          "sourceCode": "BCB",
+          "tag": "GRSAC & Res. BCB 139",
+          "themeId": "climatico",
+          "date": "set/2026 (publicação); vigência jan/2027",
+          "relevance": "alto",
+          "confidence": "alto",
+          "normRef": "Res. BCB 586/2026; IN BCB 772/2026 (sucede o regime da Res. BCB 139/2021)",
+          "metric": "Tabelas CRFRA-GOV, CRFRA-EST, CRFRA-GER, CRFRB e CRFR1 para S1–S4; vigência em jan/2027",
+          "url": "https://www.legisweb.com.br/legislacao/?id=500459"
+        },
+        {
+          "title": "Emissões financiadas por setor (GHG Protocol) e fatores de emissão nacionais da FEBRABAN para o risco de transição",
+          "body": "Análise do mercado (aprox. set/2026) afirma que a partir da data-base de 2027 a emissão financiada por setor entra no GRSAC com metodologia do GHG Protocol e plano de transição com metas para 2030, 2040 e 2050. A mesma fonte informa que a federação criou um grupo de trabalho de emissões financiadas em 2025 e publicou fatores de emissão nacionais em 2026, mas ressalva que isso classifica a carteira por atividade e não é um inventário em tCO2e. Bancos devem decidir a metodologia de atribuição das emissões e a qualidade dos dados por setor ainda no 1º semestre de 2027; a fonte é secundária, por isso a confiança é média.",
+          "source": "Planton (análise de mercado)",
+          "sourceCode": "FEBRABAN",
+          "tag": "Risco Físico e de Transição",
+          "themeId": "climatico",
+          "date": "set/2026 (aprox.); data-base 2027",
+          "relevance": "alto",
+          "confidence": "médio",
+          "normRef": "Res. BCB 586/2026; Res. CMN 5.185/2024",
+          "metric": "Metas de transição para 2030, 2040 e 2050; emissões financiadas por setor a partir da data-base 2027",
+          "url": "https://planton.eco.br/pt/blog/em-bancos-e-seguradoras-a-carteira-emite-700-vezes-mais-que-o-predio"
+        },
+        {
+          "title": "NGFS Fase V: Scenario Explorer (IIASA) atualizado em 22/12/2026, com variáveis de perda física afetadas",
+          "body": "A página oficial da NGFS informa que o NGFS IIASA Scenario Explorer foi atualizado em 22 de dezembro de 2026. A página também indica que as variáveis afetadas são as que refletem as estimativas de perda física de Kotz et al.. Bancos que calibram PD/LGD de risco físico com dados da Fase V devem baixar o dataset de novo e conferir se usaram essas variáveis. Em fevereiro de 2026 foi incluído um mapeamento das variáveis IAM para as classificações NACE, GICS e IEA, que ajuda a alinhar setores às tabelas CRFR1 do GRSAC.",
+          "source": "NGFS (ngfs.net)",
+          "sourceCode": "FSB",
+          "tag": "Cenários NGFS",
+          "themeId": "climatico",
+          "date": "22/12/2026",
+          "relevance": "alto",
+          "confidence": "alto",
+          "normRef": "",
+          "metric": "Atualização do Scenario Explorer em 22/12/2026; mapeamento NACE/GICS/IEA incluído em fev/2026",
+          "url": "https://www.ngfs.net/en/publications-and-statistics/publications/ngfs-climate-scenarios-central-banks-and-supervisors-phase-v"
+        },
+        {
+          "title": "Stress tests climáticos do BCE/BoE: sem capital adicional, com efeito via Pilar 2 e SREP",
+          "body": "Síntese de mercado atualizada em 20/11/2026 registra que os primeiros testes do BCE e do Banco da Inglaterra disseram não servir para fixar exigências de capital. O BCE, em discurso de 23/10/2026, afirmou que os resultados são estimativas parciais e exigem análise de sensibilidade e julgamento de especialistas. A mesma fonte cita o SREP do BCE, com requisito global de capital médio de 15,6% dos RWA e Pilar 2 (P2R) de cerca de 2,1%, sem adicional específico para clima. Para um banco brasileiro, isso indica que o stress test climático tende a entrar na supervisão qualitativa (ICAAP e governança) antes de virar requisito de capital. A fonte é secundária e não há norma do BCB equivalente, por isso a confiança é média.",
+          "source": "Negotium Infinitum (cita BCE/SREP)",
+          "sourceCode": "BIS",
+          "tag": "Stress Test Climático",
+          "themeId": "climatico",
+          "date": "out–nov/2026 (atualização de 20/11/2026)",
+          "relevance": "médio",
+          "confidence": "médio",
+          "normRef": "",
+          "metric": "Requisito global de capital médio de 15,6% dos RWA; P2R de cerca de 2,1% (SREP do BCE); sem adicional climático",
+          "url": "https://negotiuminfinitum.com/en/articles/esg-ngfs-climate-stress-test-banks"
+        },
+        {
+          "title": "ISSB/IFRS S2 no Brasil: Res. CMN 5.185 segue para bancos e FEBRABAN publica guia de implementação",
+          "body": "A FEBRABAN publicou em jul/2026 o Guia de Implementação da IFRS S1 e S2 para instituições financeiras brasileiras. Uma fonte secundária diz que a Res. CMN 5.185/2024 exige o padrão dos segmentos S1 e S2 a partir de 2026 e do S3 a partir de 2028. Outra fonte diz que a CVM 244/2026 altera o regime das companhias abertas, mas não desmobiliza o trilho prudencial CMN/BCB. Bancos devem tratar o prazo do S3 como confirmado apenas após conferir o texto da Res. CMN 5.185. Em paralelo, a proposta da Susep em consulta prevê vigência em 31/12/2026, coleta em 2027 e primeira divulgação em 2028, o que afeta conglomerados com seguradoras.",
+          "source": "FEBRABAN / CMN",
+          "sourceCode": "FEBRABAN",
+          "tag": "ISSB / IFRS S2 & TCFD",
+          "themeId": "climatico",
+          "date": "jul/2026 (guia); dez/2026 (status Susep)",
+          "relevance": "médio",
+          "confidence": "médio",
+          "normRef": "Res. CMN 5.185/2024; CBPS 01 e 02",
+          "metric": "Segmentos S1/S2 a partir de 2026 e S3 a partir de 2028 (fonte secundária); Susep: vigência proposta em 31/12/2026, 1ª divulgação em 2028",
+          "url": "https://cmsarquivos.febraban.org.br/Arquivos/documentos/PDF/Guia%20de%20Implementa%C3%A7%C3%A3o%20da%20IFRS%20S1%20e%20S2%20para%20Institui%C3%A7%C3%B5es%20Financieras_2026(1).pdf"
+        }
+      ]
+    }
+  ]
+}

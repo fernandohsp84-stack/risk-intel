@@ -1,6 +1,16 @@
 {
-  "atualizado": "31/12, 14:45",
+  "atualizado": "01/01, 14:58",
   "edicoes": [
+    {
+      "data": "2027-01-01",
+      "foco": "Risco Climático",
+      "manchete": "Nos últimos 30 dias, a busca não achou norma nova do BCB ou do CMN sobre risco climático. O achado primário mais recente é a atualização do NGFS Scenario Explorer (Fase V) em 22/12/2026. O restante vem de fontes secundár",
+      "editorias": 1,
+      "itens": 6,
+      "temas": [
+        "Risco Climático"
+      ]
+    },
     {
       "data": "2026-12-31",
       "foco": "Risco de Mercado e Liquidez",
